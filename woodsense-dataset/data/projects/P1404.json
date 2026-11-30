@@ -1,0 +1,223 @@
+{
+  "id": "P1404",
+  "title": "Wooden Bunk Bed With Storage",
+  "category": "Kid Space",
+  "categories": [
+    "Kid Space",
+    "Bedroom"
+  ],
+  "difficulty": "Advanced",
+  "estimated_time_hours": 24,
+  "estimated_time_raw": "24 hours",
+  "finished_size": {
+    "l": 2465,
+    "w": 1130,
+    "h": 1660,
+    "raw": "2465×1130×1660mm"
+  },
+  "wood_types": [
+    "Pine",
+    "Plywood"
+  ],
+  "tools": [
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Circular Saw",
+      "image_url": null
+    },
+    {
+      "name": "Track Saw Guide Rail",
+      "image_url": null
+    },
+    {
+      "name": "Jigsaw",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Sliding Bevel",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Allen Key",
+      "image_url": null
+    },
+    {
+      "name": "Power Sander",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Round Dowels",
+      "quantity": "32",
+      "spec": "10 × 40 mm"
+    },
+    {
+      "name": "Bolts",
+      "quantity": "16",
+      "spec": "M8 × 80 mm"
+    },
+    {
+      "name": "Bolts",
+      "quantity": "8",
+      "spec": "M8 × 130 mm"
+    },
+    {
+      "name": "Pocket Hole Screws",
+      "quantity": "58",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Plywood",
+      "quantity": "1",
+      "stock_size": "2440×1220×9 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "1",
+      "stock_size": "20×285×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "4",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "2",
+      "stock_size": "2440×1220×20 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "17",
+      "stock_size": "25×100×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "5",
+      "stock_size": "25×200×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "6",
+      "stock_size": null
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8e1f734a30d5f7021744b0568b87bc3022e788f8cbe4abac22ae5c3af9030703.webp",
+      "type": "main_image",
+      "id": "8e1f734a30d5f7021744b0568b87bc3022e788f8cbe4abac22ae5c3af9030703"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8dcf4ac714b57e556945f191444d91bc5465cad1e6155dad59de78c67b18a87b.webp",
+      "type": "main_image",
+      "id": "8dcf4ac714b57e556945f191444d91bc5465cad1e6155dad59de78c67b18a87b"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/997db5f68fa1aaa2f766e3aad8013d51cdab2aad8637d24795dc246d62c4800c.webp",
+      "type": "pdf_preview_image",
+      "id": "997db5f68fa1aaa2f766e3aad8013d51cdab2aad8637d24795dc246d62c4800c"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/88bfc890d19d2aa3f10119bb185f8c6927aa474dc762a231b0060cd3a75456f6.webp",
+      "type": "pdf_preview_image",
+      "id": "88bfc890d19d2aa3f10119bb185f8c6927aa474dc762a231b0060cd3a75456f6"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77.webp",
+      "type": "tool_image",
+      "id": "8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/56d6d8565b7a4b13677d20e6db6900881dc287e12f83f04e2bf5f15fbc6a462f.webp",
+      "type": "tool_image",
+      "id": "56d6d8565b7a4b13677d20e6db6900881dc287e12f83f04e2bf5f15fbc6a462f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010.webp",
+      "type": "tool_image",
+      "id": "c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6a8aa3b8e9b8442c90959cedea2a9341b6570421292f91f8d29112af83eea600.webp",
+      "type": "tool_image",
+      "id": "6a8aa3b8e9b8442c90959cedea2a9341b6570421292f91f8d29112af83eea600"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/content/asset/96f4a752-4718-474f-8b29-1acf89f0f4aa.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 11,
+    "materials": 4,
+    "shopping": 7,
+    "cutting_parts": 7,
+    "materials_declared": 4,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

@@ -1,0 +1,179 @@
+{
+  "count": 12,
+  "categories": [
+    {
+      "name": "Bathroom",
+      "project_count": 4,
+      "project_ids": [
+        "P1016",
+        "P1020",
+        "P1324",
+        "P1408"
+      ]
+    },
+    {
+      "name": "Bedroom",
+      "project_count": 5,
+      "project_ids": [
+        "P1018",
+        "P1221",
+        "P1404",
+        "P1412",
+        "P1416"
+      ]
+    },
+    {
+      "name": "Decor",
+      "project_count": 3,
+      "project_ids": [
+        "P1041",
+        "P1409",
+        "P1434"
+      ]
+    },
+    {
+      "name": "Entryway",
+      "project_count": 5,
+      "project_ids": [
+        "P1015",
+        "P1018",
+        "P1341",
+        "P1407",
+        "P1420"
+      ]
+    },
+    {
+      "name": "Garden & Plants",
+      "project_count": 4,
+      "project_ids": [
+        "P1041",
+        "P1060",
+        "P1217",
+        "P1409"
+      ]
+    },
+    {
+      "name": "Kid Space",
+      "project_count": 5,
+      "project_ids": [
+        "P1054",
+        "P1372",
+        "P1387",
+        "P1396",
+        "P1404"
+      ]
+    },
+    {
+      "name": "Kitchen",
+      "project_count": 6,
+      "project_ids": [
+        "P1220",
+        "P1231",
+        "P1249",
+        "P1297",
+        "P1298",
+        "P1301"
+      ]
+    },
+    {
+      "name": "Living Room",
+      "project_count": 11,
+      "project_ids": [
+        "P1007",
+        "P1018",
+        "P1283",
+        "P1328",
+        "P1336",
+        "P1351",
+        "P1390",
+        "P1391",
+        "P1393",
+        "P1405",
+        "P1434"
+      ]
+    },
+    {
+      "name": "Office",
+      "project_count": 5,
+      "project_ids": [
+        "P1006",
+        "P1007",
+        "P1047",
+        "P1203",
+        "P1256"
+      ]
+    },
+    {
+      "name": "Outdoor",
+      "project_count": 24,
+      "project_ids": [
+        "P1015",
+        "P1032",
+        "P1034",
+        "P1037",
+        "P1054",
+        "P1060",
+        "P1217",
+        "P1336",
+        "P1341",
+        "P1372",
+        "P1374",
+        "P1377",
+        "P1387",
+        "P1390",
+        "P1391",
+        "P1393",
+        "P1396",
+        "P1405",
+        "P1406",
+        "P1407",
+        "P1409",
+        "P1413",
+        "P1414",
+        "P1437"
+      ]
+    },
+    {
+      "name": "Storage",
+      "project_count": 24,
+      "project_ids": [
+        "P1006",
+        "P1007",
+        "P1018",
+        "P1020",
+        "P1047",
+        "P1203",
+        "P1220",
+        "P1221",
+        "P1231",
+        "P1249",
+        "P1297",
+        "P1298",
+        "P1301",
+        "P1324",
+        "P1328",
+        "P1341",
+        "P1351",
+        "P1393",
+        "P1407",
+        "P1412",
+        "P1413",
+        "P1416",
+        "P1420",
+        "P1422"
+      ]
+    },
+    {
+      "name": "Woodworking Studio",
+      "project_count": 6,
+      "project_ids": [
+        "P1200",
+        "P1371",
+        "P1400",
+        "P1401",
+        "P1408",
+        "P1422"
+      ]
+    }
+  ]
+}

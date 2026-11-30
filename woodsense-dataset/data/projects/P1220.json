@@ -1,0 +1,243 @@
+{
+  "id": "P1220",
+  "title": "Rustic Wall-Mounted Spice Rack",
+  "category": "Kitchen",
+  "categories": [
+    "Kitchen",
+    "Storage"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 8,
+  "estimated_time_raw": "8 hours",
+  "finished_size": {
+    "l": 700,
+    "w": 156,
+    "h": 630,
+    "raw": "700×156×630mm"
+  },
+  "wood_types": [
+    "Pine Board",
+    "Black Walnut"
+  ],
+  "tools": [
+    {
+      "name": "Circular Saw",
+      "image_url": null
+    },
+    {
+      "name": "Jigsaw",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Power Sander",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Wood Router",
+      "image_url": null
+    },
+    {
+      "name": "Compass",
+      "image_url": null
+    },
+    {
+      "name": "Screwdriver",
+      "image_url": null
+    },
+    {
+      "name": "Spirit Level",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Cylindrical Hooks (8 × 80 mm)",
+      "quantity": "6",
+      "spec": "8 × 80 mm"
+    },
+    {
+      "name": "Brass Screws (35 mm)",
+      "quantity": "8",
+      "spec": "35 mm"
+    },
+    {
+      "name": "Cylindrical Hooks (8 × 80 mm)",
+      "quantity": null,
+      "spec": "8 × 80 mm"
+    },
+    {
+      "name": "Pocket Hole Screws (32 mm)",
+      "quantity": "14",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Wood Screws (50 mm)",
+      "quantity": "16",
+      "spec": "50 mm"
+    },
+    {
+      "name": "Plastic Wall Anchors with Matching Screws",
+      "quantity": "4",
+      "spec": null
+    },
+    {
+      "name": "Wood Glue",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Sandpaper",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Wood Finish",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Clear Wood Wax Oil",
+      "quantity": null,
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Black Walnut",
+      "quantity": "1",
+      "stock_size": "30×40×2400 mm"
+    },
+    {
+      "item": "Pine Board",
+      "quantity": "1",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Pine Board",
+      "quantity": "1",
+      "stock_size": "2440×1220×18 mm"
+    },
+    {
+      "item": "Pine Board",
+      "quantity": "1",
+      "stock_size": "25×150×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/134918db0ef752767207ba40dca41bd39f868d7ee6c9c1aeca7eccf9e36490f1.webp",
+      "type": "main_image",
+      "id": "134918db0ef752767207ba40dca41bd39f868d7ee6c9c1aeca7eccf9e36490f1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/42593e50b8065dbcf2c3671ee6bd6415db3ca24077294d50ba114df27f6c3c3d.webp",
+      "type": "pdf_preview_image",
+      "id": "42593e50b8065dbcf2c3671ee6bd6415db3ca24077294d50ba114df27f6c3c3d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa2085960138446fa779490cd63e1c530f0ee57fc803f08c397bffd37bc8df8a.webp",
+      "type": "pdf_preview_image",
+      "id": "fa2085960138446fa779490cd63e1c530f0ee57fc803f08c397bffd37bc8df8a"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77.webp",
+      "type": "tool_image",
+      "id": "8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010.webp",
+      "type": "tool_image",
+      "id": "c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp",
+      "type": "tool_image",
+      "id": "c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9.webp",
+      "type": "tool_image",
+      "id": "f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/124a96613fa24104bb1c81e2cb497e25ecdb7c11c6466299984f298f16b89f22.webp",
+      "type": "tool_image",
+      "id": "124a96613fa24104bb1c81e2cb497e25ecdb7c11c6466299984f298f16b89f22"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/134918db0ef752767207ba40dca41bd39f868d7ee6c9c1aeca7eccf9e36490f1.webp",
+      "type": "cover_image",
+      "id": "134918db0ef752767207ba40dca41bd39f868d7ee6c9c1aeca7eccf9e36490f1"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/09d73cfc8d9952dab60ad08dba9e83e5563b381da78c91a2d001fe3d3d0bfd3a.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 11,
+    "materials": 10,
+    "shopping": 4,
+    "cutting_parts": 3,
+    "materials_declared": 8,
+    "shopping_declared": 3
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

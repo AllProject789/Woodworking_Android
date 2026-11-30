@@ -1,0 +1,154 @@
+{
+  "id": "P1374",
+  "title": "Classic Backyard Wooden Chicken Coop",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor"
+  ],
+  "difficulty": "Advanced",
+  "estimated_time_hours": 80,
+  "estimated_time_raw": "80 hours",
+  "finished_size": {
+    "l": 2538,
+    "w": 1100,
+    "h": 1837,
+    "raw": "2538×1100×1837mm"
+  },
+  "wood_types": [
+    "Treated Pine Lumber",
+    "Treated Pine",
+    "Plywood"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Protractor",
+      "image_url": null
+    },
+    {
+      "name": "Marking Gauge",
+      "image_url": null
+    },
+    {
+      "name": "Table Saw",
+      "image_url": null
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Nail Gun",
+      "image_url": null
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pocket Screws",
+      "quantity": "311",
+      "spec": "ST3.5 × 30 mm"
+    },
+    {
+      "name": "Pocket Hole Plugs",
+      "quantity": "150",
+      "spec": null
+    },
+    {
+      "name": "Pocket Screws",
+      "quantity": "16",
+      "spec": "ST3.5 × 25 mm"
+    },
+    {
+      "name": "Corner Braces",
+      "quantity": "32",
+      "spec": "25 × 25 × 30 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Treated Pine",
+      "quantity": "24",
+      "stock_size": "25×100×2400 mm"
+    },
+    {
+      "item": "Treated Pine",
+      "quantity": "1",
+      "stock_size": "25×50×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6dbd6739af26a59623eefa01d3f67364c412bd02b43222025c1538ee0f71425b.webp",
+      "type": "main_image",
+      "id": "6dbd6739af26a59623eefa01d3f67364c412bd02b43222025c1538ee0f71425b"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/e4f7b0403d042cd5d5d89a5365e1787bfde919441ea4b7348f884358adf86a13.webp",
+      "type": "main_image",
+      "id": "e4f7b0403d042cd5d5d89a5365e1787bfde919441ea4b7348f884358adf86a13"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6dbd6739af26a59623eefa01d3f67364c412bd02b43222025c1538ee0f71425b.webp",
+      "type": "cover_image",
+      "id": "6dbd6739af26a59623eefa01d3f67364c412bd02b43222025c1538ee0f71425b"
+    }
+  ],
+  "pdf_plan": {
+    "url": null,
+    "available": false
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 10,
+    "materials": 4,
+    "shopping": 2,
+    "cutting_parts": null,
+    "materials_declared": 8,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": false,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "unobserved",
+    "images": "api_capture",
+    "pdf_plan": "none",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

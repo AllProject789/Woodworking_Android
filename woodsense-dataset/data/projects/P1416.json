@@ -1,0 +1,243 @@
+{
+  "id": "P1416",
+  "title": "Loft Bed with Integrated Desk",
+  "category": "Bedroom",
+  "categories": [
+    "Bedroom",
+    "Storage"
+  ],
+  "difficulty": "Advanced",
+  "estimated_time_hours": 80,
+  "estimated_time_raw": "80 hours",
+  "finished_size": {
+    "l": 2435,
+    "w": 1080,
+    "h": 1750,
+    "raw": "2435×1080×1750mm"
+  },
+  "wood_types": [
+    "Pine",
+    "Pine Lumber",
+    "Pine Edge-Glued Panel"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": null
+    },
+    {
+      "name": "Chisel",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Trim Router",
+      "image_url": null
+    },
+    {
+      "name": "Domino Joiner",
+      "image_url": null
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": null
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": null
+    },
+    {
+      "name": "Nail Gun",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pocket Screws",
+      "quantity": "160",
+      "spec": "ST3.5*30mm"
+    },
+    {
+      "name": "Pocket Hole Plugs",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Domino Tenons",
+      "quantity": "3",
+      "spec": "40*26*8mm"
+    },
+    {
+      "name": "Corner Brackets",
+      "quantity": "8",
+      "spec": "30*25*25mm"
+    },
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "32",
+      "spec": "ST3.5*15mm"
+    },
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "20",
+      "spec": "ST3.5*40mm"
+    },
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "36",
+      "spec": null
+    },
+    {
+      "name": "Brad Nails",
+      "quantity": "1",
+      "spec": "F30"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pine Lumber",
+      "quantity": "3",
+      "stock_size": "25×150×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "1",
+      "stock_size": "2440×1220×15 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": null,
+      "stock_size": "2440×1220×18 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "2",
+      "stock_size": "30×40×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "6",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": null,
+      "stock_size": "25×50×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/content/asset/2dff8036-eeff-40cf-b32f-1362c5e26798.png",
+      "type": "main_image",
+      "id": "dc91f6b9f2c79b56092a8bb627902bd98cfad3d9d9934818869035e1097ce5b7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/content/asset/8d6a619e-aed7-4612-aefe-3d5a3531edb3.webp",
+      "type": "pdf_preview_image",
+      "id": "e25c0d8a60e5c9a80e91f06b29dff949e35aa9efe73cf5839f2d7cbc8206553b"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/content/asset/f8462fe7-58a3-45d0-985f-6554112dafea.webp",
+      "type": "pdf_preview_image",
+      "id": "34130b3d9124bdc0034df95d984b33935aa0bb0c11e7588778732a7b3a65feac"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b.webp",
+      "type": "tool_image",
+      "id": "75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp",
+      "type": "tool_image",
+      "id": "c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45.webp",
+      "type": "tool_image",
+      "id": "6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/content/asset/e3368aca-6419-45c0-a8b5-7347069964f1.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 12,
+    "materials": 8,
+    "shopping": 6,
+    "cutting_parts": 7,
+    "materials_declared": 10,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

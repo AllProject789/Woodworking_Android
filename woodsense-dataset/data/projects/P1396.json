@@ -1,0 +1,225 @@
+{
+  "id": "P1396",
+  "title": "A-Frame Wooden Kids Playhouse",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor",
+    "Kid Space"
+  ],
+  "difficulty": "Advanced",
+  "estimated_time_hours": 24,
+  "estimated_time_raw": "24 hours",
+  "finished_size": {
+    "l": 2257,
+    "w": 1300,
+    "h": 2079,
+    "raw": "2257×1300×2079mm"
+  },
+  "wood_types": [
+    "Pine",
+    "Birch Plywood"
+  ],
+  "tools": [
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Circular Saw",
+      "image_url": null
+    },
+    {
+      "name": "Table Saw",
+      "image_url": null
+    },
+    {
+      "name": "Jigsaw",
+      "image_url": null
+    },
+    {
+      "name": "Chisel",
+      "image_url": null
+    },
+    {
+      "name": "Protractor",
+      "image_url": null
+    },
+    {
+      "name": "Sliding Bevel",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Screwdriver",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Wood Router",
+      "image_url": null
+    },
+    {
+      "name": "Track Saw Guide Rail",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Deck Screws",
+      "quantity": "1 box",
+      "spec": "75 mm"
+    },
+    {
+      "name": "Deck Screws",
+      "quantity": "1 box",
+      "spec": "50 mm"
+    },
+    {
+      "name": "Deck Screws",
+      "quantity": "1 box",
+      "spec": "38 mm"
+    },
+    {
+      "name": "Deck Screws",
+      "quantity": "1 box",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Pocket Hole Screws",
+      "quantity": "1 box",
+      "spec": "50 mm"
+    },
+    {
+      "name": "Pocket Hole Screws",
+      "quantity": "1 box",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "1 box",
+      "spec": "12 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Birch Plywood",
+      "quantity": "4",
+      "stock_size": "2440×1220×18 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/15526670fdd8ee5653ac9abe16e2e6c1c3206339ea5d6143904aab0e33ca0ed1.webp",
+      "type": "main_image",
+      "id": "15526670fdd8ee5653ac9abe16e2e6c1c3206339ea5d6143904aab0e33ca0ed1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f5d6bdb9bed83dc37bd4fe60c3ed763e65434e657235ec7c6faac8067aa3b668.webp",
+      "type": "pdf_preview_image",
+      "id": "f5d6bdb9bed83dc37bd4fe60c3ed763e65434e657235ec7c6faac8067aa3b668"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/08521b5ed1067b0e1dc532dcbf78ac18c4c75164de990c3503461aedd3c22c34.webp",
+      "type": "pdf_preview_image",
+      "id": "08521b5ed1067b0e1dc532dcbf78ac18c4c75164de990c3503461aedd3c22c34"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77.webp",
+      "type": "tool_image",
+      "id": "8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae.webp",
+      "type": "tool_image",
+      "id": "7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010.webp",
+      "type": "tool_image",
+      "id": "c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b.webp",
+      "type": "tool_image",
+      "id": "75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/00e855fd1b0776eec3f3d4e85d9c58886379208840241e7e61d78a4cbb9a2ad5.webp",
+      "type": "tool_image",
+      "id": "00e855fd1b0776eec3f3d4e85d9c58886379208840241e7e61d78a4cbb9a2ad5"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/dad19874ae0e17b0ae59c184338f6929560b5734475495291eaf779018b27065.webp",
+      "type": "tool_image",
+      "id": "dad19874ae0e17b0ae59c184338f6929560b5734475495291eaf779018b27065"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6a8aa3b8e9b8442c90959cedea2a9341b6570421292f91f8d29112af83eea600.webp",
+      "type": "tool_image",
+      "id": "6a8aa3b8e9b8442c90959cedea2a9341b6570421292f91f8d29112af83eea600"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/15526670fdd8ee5653ac9abe16e2e6c1c3206339ea5d6143904aab0e33ca0ed1.webp",
+      "type": "cover_image",
+      "id": "15526670fdd8ee5653ac9abe16e2e6c1c3206339ea5d6143904aab0e33ca0ed1"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/content/asset/1c951d52-a0a0-4f34-bad4-03df40f18e4a.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 14,
+    "materials": 7,
+    "shopping": 1,
+    "cutting_parts": 5,
+    "materials_declared": 4,
+    "shopping_declared": 3
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

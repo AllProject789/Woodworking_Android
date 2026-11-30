@@ -1,0 +1,138 @@
+{
+  "id": "P1408",
+  "title": "Standard Lumber Three-Step Stool",
+  "category": "Woodworking Studio",
+  "categories": [
+    "Woodworking Studio",
+    "Bathroom"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 8,
+  "estimated_time_raw": "8 hours",
+  "finished_size": {
+    "l": 610,
+    "w": 660,
+    "h": 762,
+    "raw": "610×660×762mm"
+  },
+  "wood_types": [
+    "Pine Lumber"
+  ],
+  "tools": [
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Try Square",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp"
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "60",
+      "spec": "50 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pine Lumber",
+      "quantity": "5",
+      "stock_size": "40×90×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7aff9c486f511d97970f20973551c3dda801d0d39efc9944fa3edb85dfb0d159.webp",
+      "type": "main_image",
+      "id": "7aff9c486f511d97970f20973551c3dda801d0d39efc9944fa3edb85dfb0d159"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/334693b3e16cb3952313de5c1415d9370d4753349b7c3b3cf283d369e24ae989.webp",
+      "type": "pdf_preview_image",
+      "id": "334693b3e16cb3952313de5c1415d9370d4753349b7c3b3cf283d369e24ae989"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fd4696838547c235c2aa625bd1c7211c8f59cb9bf91139c8e2fa3fc31daa923d.webp",
+      "type": "pdf_preview_image",
+      "id": "fd4696838547c235c2aa625bd1c7211c8f59cb9bf91139c8e2fa3fc31daa923d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp",
+      "type": "tool_image",
+      "id": "4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/c48d958bb56b66ea1953bac747ce69fcebc4357c144f2febb4cc19c963a86641.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 5,
+    "materials": 1,
+    "shopping": 1,
+    "cutting_parts": 3,
+    "materials_declared": 1,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "api_capture",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

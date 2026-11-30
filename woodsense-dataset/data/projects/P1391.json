@@ -1,0 +1,190 @@
+{
+  "id": "P1391",
+  "title": "Modern Outdoor Wooden Armchair",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor",
+    "Living Room"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 12,
+  "estimated_time_raw": "12 hours",
+  "finished_size": {
+    "l": 755,
+    "w": 815,
+    "h": 768,
+    "raw": "755×815×768mm"
+  },
+  "wood_types": [
+    "Pine"
+  ],
+  "tools": [
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Circular Saw",
+      "image_url": null
+    },
+    {
+      "name": "Domino Joiner",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Round Dowels",
+      "quantity": "8",
+      "spec": "8 × 50 mm"
+    },
+    {
+      "name": "Pocket Hole Screws",
+      "quantity": "28",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Pocket Hole Screws",
+      "quantity": "4",
+      "spec": "50 mm"
+    },
+    {
+      "name": "Deck Screws",
+      "quantity": "14",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Deck Screws",
+      "quantity": "2",
+      "spec": "38 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pine",
+      "quantity": "1",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "3",
+      "stock_size": "25×100×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/61ac76a38dd433ce61fdaa0060dc18d813a6f19a1d8b653ebee83efb09ff0902.webp",
+      "type": "main_image",
+      "id": "61ac76a38dd433ce61fdaa0060dc18d813a6f19a1d8b653ebee83efb09ff0902"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8aa6ebcba0634b4f3a1a003f8b926f1d815ddb88bac93e4ea676b57a73acb71c.webp",
+      "type": "main_image",
+      "id": "8aa6ebcba0634b4f3a1a003f8b926f1d815ddb88bac93e4ea676b57a73acb71c"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/23a52dfe31cb84a3d1e8efb2cf055f23c8cadb2795610fbdc2241c42d89aca66.webp",
+      "type": "pdf_preview_image",
+      "id": "23a52dfe31cb84a3d1e8efb2cf055f23c8cadb2795610fbdc2241c42d89aca66"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/0f0a9aea6597de3a0170208f40ad61ae72090f46d2297199cdfaacff6d0b4041.webp",
+      "type": "pdf_preview_image",
+      "id": "0f0a9aea6597de3a0170208f40ad61ae72090f46d2297199cdfaacff6d0b4041"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77.webp",
+      "type": "tool_image",
+      "id": "8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80.webp",
+      "type": "tool_image",
+      "id": "3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp",
+      "type": "tool_image",
+      "id": "c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/b61698829232c485ea67cf323cc24de9b9ed15a1a29a71bf4e4a5cce72a3085a.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 8,
+    "materials": 5,
+    "shopping": 2,
+    "cutting_parts": 3,
+    "materials_declared": 2,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

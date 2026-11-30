@@ -1,0 +1,205 @@
+{
+  "id": "P1336",
+  "title": "Minimalist Round Wooden Stool",
+  "category": "Living Room",
+  "categories": [
+    "Living Room",
+    "Outdoor"
+  ],
+  "difficulty": "Advanced",
+  "estimated_time_hours": 24,
+  "estimated_time_raw": "24 hours",
+  "finished_size": {
+    "l": 350,
+    "w": 350,
+    "h": 458,
+    "raw": "350×350×458mm"
+  },
+  "wood_types": [
+    "Black Walnut"
+  ],
+  "tools": [
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Try Square",
+      "image_url": null
+    },
+    {
+      "name": "Sliding Bevel",
+      "image_url": null
+    },
+    {
+      "name": "Table Saw",
+      "image_url": null
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Jointer",
+      "image_url": null
+    },
+    {
+      "name": "Thickness Planer",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Power Sander",
+      "image_url": null
+    },
+    {
+      "name": "Compass",
+      "image_url": null
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": null
+    },
+    {
+      "name": "Tenon Saw",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Black Walnut Dowels , L30 mm",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Ø6 mm,L30 mm",
+      "quantity": "3",
+      "spec": null
+    },
+    {
+      "name": "Round Dowels , L40 mm",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Ø8 mm,L40 mm",
+      "quantity": "12",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Black Walnut",
+      "quantity": "1",
+      "stock_size": "2440×1220×35 mm"
+    },
+    {
+      "item": "Black Walnut",
+      "quantity": "1",
+      "stock_size": "40×50×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be38e1f0090883e32b1c9a91cf45e2495a924484470e77372339763a862ef401.webp",
+      "type": "main_image",
+      "id": "be38e1f0090883e32b1c9a91cf45e2495a924484470e77372339763a862ef401"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/70415968856033dee3b295e4ae3ea34ab7e7bcd95b295b9099b49df1e0d47785.webp",
+      "type": "pdf_preview_image",
+      "id": "70415968856033dee3b295e4ae3ea34ab7e7bcd95b295b9099b49df1e0d47785"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/944704910f123e375ed1555b5e2a4c53c0c96c19356f1267f642c0828eb984fd.webp",
+      "type": "pdf_preview_image",
+      "id": "944704910f123e375ed1555b5e2a4c53c0c96c19356f1267f642c0828eb984fd"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp",
+      "type": "tool_image",
+      "id": "4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6a8aa3b8e9b8442c90959cedea2a9341b6570421292f91f8d29112af83eea600.webp",
+      "type": "tool_image",
+      "id": "6a8aa3b8e9b8442c90959cedea2a9341b6570421292f91f8d29112af83eea600"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae.webp",
+      "type": "tool_image",
+      "id": "7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/dc836e248be562039c33836bcd446784f5d20f96188d521d6c51dc2a4932b0ff.webp",
+      "type": "tool_image",
+      "id": "dc836e248be562039c33836bcd446784f5d20f96188d521d6c51dc2a4932b0ff"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/1fbb92ba928a25e4dbff57ffdf1389ca55dadad090e5637b0ad079af9d116b5a.webp",
+      "type": "tool_image",
+      "id": "1fbb92ba928a25e4dbff57ffdf1389ca55dadad090e5637b0ad079af9d116b5a"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/5cea343dedeecd00476de867f01ce013db8e1930a293fa3c59b5887d8b051bd9.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 13,
+    "materials": 4,
+    "shopping": 2,
+    "cutting_parts": 2,
+    "materials_declared": 12,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

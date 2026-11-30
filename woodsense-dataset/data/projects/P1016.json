@@ -1,0 +1,167 @@
+{
+  "id": "P1016",
+  "title": "Minimalist Wooden Bathtub Tray",
+  "category": "Bathroom",
+  "categories": [
+    "Bathroom"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 4,
+  "estimated_time_raw": "4 hours",
+  "finished_size": {
+    "l": 1000,
+    "w": 280,
+    "h": 75,
+    "raw": "1000×280×75mm"
+  },
+  "wood_types": [
+    "Black Walnut"
+  ],
+  "tools": [
+    {
+      "name": "Panel Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Screwdriver",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Try Square",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Handle (C-C ≈128 mm)",
+      "quantity": "2",
+      "spec": "Hole center spacing 128 mm"
+    },
+    {
+      "name": "Handle Screws (35 mm)",
+      "quantity": "4",
+      "spec": "35 mm"
+    },
+    {
+      "name": "Wood Screws (50 mm)",
+      "quantity": "4",
+      "spec": "50 mm"
+    },
+    {
+      "name": "Wood Finish and Wood Sealer",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Sandpaper",
+      "quantity": null,
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Black Walnut",
+      "quantity": "1",
+      "stock_size": "25×280×2400 mm"
+    },
+    {
+      "item": "Black Walnut",
+      "quantity": "1",
+      "stock_size": "25×50×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/d1924d4926b13cfd090d26e3b410b2b114763c7d519025a7f5fbc17e73bf0e95.webp",
+      "type": "main_image",
+      "id": "d1924d4926b13cfd090d26e3b410b2b114763c7d519025a7f5fbc17e73bf0e95"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/0dcd03e254c65603fe453f48d3333400fbcd7a12b0a24c50b75b2cb34aeb36ef.webp",
+      "type": "pdf_preview_image",
+      "id": "0dcd03e254c65603fe453f48d3333400fbcd7a12b0a24c50b75b2cb34aeb36ef"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/9b2790a4dcbdb04cac2a1bfb05871e8e8bed72148060595ea10287ce71fb83e0.webp",
+      "type": "pdf_preview_image",
+      "id": "9b2790a4dcbdb04cac2a1bfb05871e8e8bed72148060595ea10287ce71fb83e0"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736.webp",
+      "type": "tool_image",
+      "id": "654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp",
+      "type": "tool_image",
+      "id": "4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/d1924d4926b13cfd090d26e3b410b2b114763c7d519025a7f5fbc17e73bf0e95.webp",
+      "type": "cover_image",
+      "id": "d1924d4926b13cfd090d26e3b410b2b114763c7d519025a7f5fbc17e73bf0e95"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/caf918f195c4964b82b5b1df69e41eac90eddc133ae816cedea41edf42d1a2f6.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 5,
+    "materials": 5,
+    "shopping": 2,
+    "cutting_parts": null,
+    "materials_declared": 5,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "api_capture",
+    "shopping_list": "device_ui",
+    "parts": "unobserved",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

@@ -1,0 +1,181 @@
+{
+  "id": "P1297",
+  "title": "Two-Tier Rotating Spice Rack",
+  "category": "Kitchen",
+  "categories": [
+    "Kitchen",
+    "Storage"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 8,
+  "estimated_time_raw": "8 hours",
+  "finished_size": {
+    "l": 250,
+    "w": 250,
+    "h": 342,
+    "raw": "250×250×342mm"
+  },
+  "wood_types": [
+    "White Oak Edge-Glued Panel"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Compass",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/89af7958e6e3597f1c83741e60129e17cc0298ebe3327a9dfb445bce888a8997.webp"
+    },
+    {
+      "name": "Jigsaw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010.webp"
+    },
+    {
+      "name": "Trim Router",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Metal Bracket 1 (D238 × 60 mm)",
+      "quantity": "1",
+      "spec": "D238 × 60 mm"
+    },
+    {
+      "name": "Metal Bracket 2 (D238 × 270 mm)",
+      "quantity": "1",
+      "spec": "D238 × 270 mm"
+    },
+    {
+      "name": "Swivel Base (D203 × 16 mm)",
+      "quantity": "1",
+      "spec": "D203 × 16 mm"
+    },
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 20 mm)",
+      "quantity": "4",
+      "spec": "ST3.5 × 20 mm"
+    },
+    {
+      "name": "All-Purpose Glue",
+      "quantity": "1",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "White Oak Edge-Glued Panel",
+      "quantity": "1",
+      "stock_size": "2440×1220×18 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/96de089c86d95538a08926419dbb22e464bca72cabc8d187b585512518ee05c8.webp",
+      "type": "main_image",
+      "id": "96de089c86d95538a08926419dbb22e464bca72cabc8d187b585512518ee05c8"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/032e5772cbb0e4e12aaa537ad13ebc233e3e2b328e83a3a2444fcfe08fa2ea6c.webp",
+      "type": "pdf_preview_image",
+      "id": "032e5772cbb0e4e12aaa537ad13ebc233e3e2b328e83a3a2444fcfe08fa2ea6c"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6a687148c32151f8dd44cfe6f2b120ecc4c283e15ad432b8762758816b1bc4b3.webp",
+      "type": "pdf_preview_image",
+      "id": "6a687148c32151f8dd44cfe6f2b120ecc4c283e15ad432b8762758816b1bc4b3"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/89af7958e6e3597f1c83741e60129e17cc0298ebe3327a9dfb445bce888a8997.webp",
+      "type": "tool_image",
+      "id": "89af7958e6e3597f1c83741e60129e17cc0298ebe3327a9dfb445bce888a8997"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010.webp",
+      "type": "tool_image",
+      "id": "c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45.webp",
+      "type": "tool_image",
+      "id": "6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp",
+      "type": "tool_image",
+      "id": "323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/00e855fd1b0776eec3f3d4e85d9c58886379208840241e7e61d78a4cbb9a2ad5.webp",
+      "type": "tool_image",
+      "id": "00e855fd1b0776eec3f3d4e85d9c58886379208840241e7e61d78a4cbb9a2ad5"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/70e3d04357d95afc3f3f01c70c392bfb3dfcdd1fc6910f7fde25588b0c715ec5.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 7,
+    "materials": 5,
+    "shopping": 1,
+    "cutting_parts": 1,
+    "materials_declared": 0,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

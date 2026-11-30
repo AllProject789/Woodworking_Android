@@ -1,0 +1,192 @@
+{
+  "id": "P1400",
+  "title": "Heavy-Duty Woodworking Workbench with Vise",
+  "category": "Woodworking Studio",
+  "categories": [
+    "Woodworking Studio"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 24,
+  "estimated_time_raw": "24 hours",
+  "finished_size": {
+    "l": 2000,
+    "w": 950,
+    "h": 900,
+    "raw": "2000×950×900mm"
+  },
+  "wood_types": [
+    "Treated Pine Lumber (1950 × 600 × 80 mm)",
+    "Treated Pine Board (1950 × 250 × 25 mm)",
+    "Treated Pine Board (2000 × 300 × 25 mm)",
+    "Treated Pine Board (850 × 80 × 25 mm)",
+    "Treated Pine Board (350 × 150 × 50 mm)",
+    "Treated Pine Board (820 × 100 × 100 mm)",
+    "Treated Pine Lumber (1330 × 100 × 50 mm)",
+    "Treated Pine Lumber (780 × 100 × 50 mm)",
+    "Treated Pine Lumber (870 × 150 × 50 mm)"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Table Saw",
+      "image_url": null
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Domino Joiner",
+      "image_url": null
+    },
+    {
+      "name": "Chisel",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Domino Tenons",
+      "quantity": "31",
+      "spec": "40*26*8mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Treated Pine Lumber",
+      "quantity": "2",
+      "stock_size": "100×100×2400 mm"
+    },
+    {
+      "item": "Treated Pine Lumber",
+      "quantity": "2",
+      "stock_size": "50×100×2400 mm"
+    },
+    {
+      "item": "Treated Pine Lumber",
+      "quantity": "1",
+      "stock_size": "50×150×2400 mm"
+    },
+    {
+      "item": "Pressure-Treated Lumber",
+      "quantity": "1",
+      "stock_size": "50×150×2400 mm"
+    },
+    {
+      "item": "Treated Pine Board",
+      "quantity": "1",
+      "stock_size": "25×100×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/af24557db292372d6c3afab9cab8c2b9867079e214d1e2d49ddab4d05f85cd33.webp",
+      "type": "main_image",
+      "id": "af24557db292372d6c3afab9cab8c2b9867079e214d1e2d49ddab4d05f85cd33"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b442afbdc0a95ddba6533ac52389af5d5eed19d399838f83afb67871e2f5ef56.webp",
+      "type": "pdf_preview_image",
+      "id": "b442afbdc0a95ddba6533ac52389af5d5eed19d399838f83afb67871e2f5ef56"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/bef3aa3812732c2223e13106a63326a6e7856ba325e006fe4d752caadfec3223.webp",
+      "type": "pdf_preview_image",
+      "id": "bef3aa3812732c2223e13106a63326a6e7856ba325e006fe4d752caadfec3223"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae.webp",
+      "type": "tool_image",
+      "id": "7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80.webp",
+      "type": "tool_image",
+      "id": "3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b.webp",
+      "type": "tool_image",
+      "id": "75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp",
+      "type": "tool_image",
+      "id": "7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/2b94f667ce96eb6443cee5e292fa2c7d876a0f06a04674e1459210444a66255c.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 8,
+    "materials": 1,
+    "shopping": 5,
+    "cutting_parts": 2,
+    "materials_declared": 6,
+    "shopping_declared": 4
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

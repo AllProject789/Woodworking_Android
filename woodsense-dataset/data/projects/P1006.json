@@ -1,0 +1,143 @@
+{
+  "id": "P1006",
+  "title": "Multi-Tiered Wooden Desk Organizer",
+  "category": "Office",
+  "categories": [
+    "Office",
+    "Storage"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 32,
+  "estimated_time_raw": "32 hours",
+  "finished_size": {
+    "l": 900,
+    "w": 238,
+    "h": 468,
+    "raw": "900×238×468mm"
+  },
+  "wood_types": [
+    "Plywood"
+  ],
+  "tools": [
+    {
+      "name": "Panel Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp"
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Round Dowels (D8 × 40 mm)",
+      "quantity": "34",
+      "spec": "D8 × 40 mm"
+    },
+    {
+      "name": "Wood Glue",
+      "quantity": "1",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Plywood",
+      "quantity": "1",
+      "stock_size": "2440×1220×18 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/76fd9aaf22cb4e5ad02ce9438ad4d6df13472266ff4b2003b29062b4791bf788.webp",
+      "type": "main_image",
+      "id": "76fd9aaf22cb4e5ad02ce9438ad4d6df13472266ff4b2003b29062b4791bf788"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/84dbb5e07b0f47bb54164048931ecec378a4787b01df2f6d8496e986875bde1a.webp",
+      "type": "pdf_preview_image",
+      "id": "84dbb5e07b0f47bb54164048931ecec378a4787b01df2f6d8496e986875bde1a"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/3b80942f31be869999b3b68db2fb194b7945003eafde064137adc6b63a71b1a5.webp",
+      "type": "pdf_preview_image",
+      "id": "3b80942f31be869999b3b68db2fb194b7945003eafde064137adc6b63a71b1a5"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp",
+      "type": "tool_image",
+      "id": "323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/5a1eceb87184078a6164328b2988f1cc657c762826ee3a6e3dc11ff74916f58b.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 5,
+    "materials": 2,
+    "shopping": 1,
+    "cutting_parts": null,
+    "materials_declared": 1,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "api_capture",
+    "shopping_list": "device_ui",
+    "parts": "unobserved",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

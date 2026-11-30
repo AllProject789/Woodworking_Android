@@ -1,0 +1,184 @@
+{
+  "id": "P1371",
+  "title": "Simple DIY Woodworking Workbench",
+  "category": "Woodworking Studio",
+  "categories": [
+    "Woodworking Studio"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 32,
+  "estimated_time_raw": "32 hours",
+  "finished_size": {
+    "l": 2000,
+    "w": 850,
+    "h": 900,
+    "raw": "2000×850×900mm"
+  },
+  "wood_types": [
+    "Pressure-Treated Pine Lumber (2000 × 100 × 50 mm)",
+    "Pressure-Treated Pine Lumber (350 × 150 × 50 mm)",
+    "Other Pressure-Treated Wood Lumber (700 × 100 × 50 mm)",
+    "Pressure-Treated Pine Lumber (600 × 100 × 50 mm)",
+    "Pressure-Treated Pine Lumber (100 × 50 × 50 mm)",
+    "Pressure-Treated Pine Lumber (1800 × 150 × 50 mm)"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Domino Joiner",
+      "image_url": null
+    },
+    {
+      "name": "Trim Router",
+      "image_url": null
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": null
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Guide Rail Clamps",
+      "quantity": "1",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pressure-Treated Pine Lumber",
+      "quantity": "11",
+      "stock_size": "50×100×2400 mm"
+    },
+    {
+      "item": "Pressure-Treated Pine Lumber",
+      "quantity": "2",
+      "stock_size": "50×150×2400 mm"
+    },
+    {
+      "item": "Other Pressure-Treated Wood Lumber",
+      "quantity": "1",
+      "stock_size": "50×150×2400 mm"
+    },
+    {
+      "item": "Pressure-Treated Pine Lumber",
+      "quantity": "1",
+      "stock_size": null
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/1049ff86c80bdcdca5ba8b9cd333822972291da24087d55c59838c8e88066302.webp",
+      "type": "main_image",
+      "id": "1049ff86c80bdcdca5ba8b9cd333822972291da24087d55c59838c8e88066302"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4ea8bc0984aec6bdb0e264a4143b187dc2c37fa72e33c1b388011143215a8e48.webp",
+      "type": "pdf_preview_image",
+      "id": "4ea8bc0984aec6bdb0e264a4143b187dc2c37fa72e33c1b388011143215a8e48"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/231960175943886bc36bef89dc31766045fc99fabaa3f717df5f52ed2ae9c957.webp",
+      "type": "pdf_preview_image",
+      "id": "231960175943886bc36bef89dc31766045fc99fabaa3f717df5f52ed2ae9c957"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80.webp",
+      "type": "tool_image",
+      "id": "3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45.webp",
+      "type": "tool_image",
+      "id": "6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/00e855fd1b0776eec3f3d4e85d9c58886379208840241e7e61d78a4cbb9a2ad5.webp",
+      "type": "tool_image",
+      "id": "00e855fd1b0776eec3f3d4e85d9c58886379208840241e7e61d78a4cbb9a2ad5"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp",
+      "type": "tool_image",
+      "id": "7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/ff7ca6bf5c7a105cf7991c296b0994b1e8260db930627af652f01fa814e0404a.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 8,
+    "materials": 1,
+    "shopping": 4,
+    "cutting_parts": 4,
+    "materials_declared": 8,
+    "shopping_declared": 3
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

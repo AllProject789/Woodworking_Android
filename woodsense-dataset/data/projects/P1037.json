@@ -1,0 +1,162 @@
+{
+  "id": "P1037",
+  "title": "Classic Wooden Garden Birdhouse",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 8,
+  "estimated_time_raw": "8 hours",
+  "finished_size": {
+    "l": 250,
+    "w": 245,
+    "h": 280,
+    "raw": "250×245×280mm"
+  },
+  "wood_types": [
+    "Scots Pine Board",
+    "Wooden Rod"
+  ],
+  "tools": [
+    {
+      "name": "Panel Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp"
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp"
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 25 mm)",
+      "quantity": "24",
+      "spec": "ST3.5 × 25 mm"
+    },
+    {
+      "name": "Wood Glue",
+      "quantity": "1",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Scots Pine Board",
+      "quantity": "1",
+      "stock_size": "2440×1220×15 mm"
+    },
+    {
+      "item": "Wooden Rod (Round Dowel / Rod)",
+      "quantity": null,
+      "stock_size": null
+    },
+    {
+      "item": "Ø10×70 mm",
+      "quantity": "1",
+      "stock_size": null
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/27d6ebedb84ea14a2e8dc3e6dc66064bb714b4c690dcf135116b01d887b1e984.webp",
+      "type": "main_image",
+      "id": "27d6ebedb84ea14a2e8dc3e6dc66064bb714b4c690dcf135116b01d887b1e984"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/d925b4b42b9d5fb7a173710e6563b42407b79e9758af0d3ab6063ec4ccd76cc3.webp",
+      "type": "pdf_preview_image",
+      "id": "d925b4b42b9d5fb7a173710e6563b42407b79e9758af0d3ab6063ec4ccd76cc3"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8dcbdf3e5749722f5c58396f7905634289db83d64ec4257fdcd9cf952a92e166.webp",
+      "type": "pdf_preview_image",
+      "id": "8dcbdf3e5749722f5c58396f7905634289db83d64ec4257fdcd9cf952a92e166"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp",
+      "type": "tool_image",
+      "id": "323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/e699435ca0d6a7aa13145c8d0e22c1ecd5053c782928c62e4e74a662ffd87bd6.pdf",
+    "available": true
+  },
+  "video": {
+    "available": true,
+    "url": null
+  },
+  "counts": {
+    "tools": 6,
+    "materials": 2,
+    "shopping": 3,
+    "cutting_parts": null,
+    "materials_declared": 1,
+    "shopping_declared": 3
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": true
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "api_capture",
+    "shopping_list": "device_ui",
+    "parts": "unobserved",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

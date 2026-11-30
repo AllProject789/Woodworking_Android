@@ -1,0 +1,190 @@
+{
+  "id": "P1390",
+  "title": "Modern Wooden Patio Sofa Frame",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor",
+    "Living Room"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 16,
+  "estimated_time_raw": "16 hours",
+  "finished_size": {
+    "l": 2030,
+    "w": 815,
+    "h": 768,
+    "raw": "2030×815×768mm"
+  },
+  "wood_types": [
+    "Pine"
+  ],
+  "tools": [
+    {
+      "name": "Miter Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp"
+    },
+    {
+      "name": "Circular Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77.webp"
+    },
+    {
+      "name": "Domino Joiner",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80.webp"
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Round Dowels",
+      "quantity": "8",
+      "spec": "8 × 50 mm"
+    },
+    {
+      "name": "Pocket Hole Screws",
+      "quantity": "56",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Pocket Hole Screws",
+      "quantity": "4",
+      "spec": "50 mm"
+    },
+    {
+      "name": "Deck Screws",
+      "quantity": "35",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Deck Screws",
+      "quantity": "5",
+      "spec": "38 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pine",
+      "quantity": "1",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "8",
+      "stock_size": "25×100×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/21f2bce3f9ea2b3fe9ba234e70784181a585bec3d41d5e588be7799b8d19a2de.webp",
+      "type": "main_image",
+      "id": "21f2bce3f9ea2b3fe9ba234e70784181a585bec3d41d5e588be7799b8d19a2de"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4f343f6c7f7f798119ae9db10d25b3cc4a95c2015dda46e2ff8f41e5fbc9bdbb.webp",
+      "type": "pdf_preview_image",
+      "id": "4f343f6c7f7f798119ae9db10d25b3cc4a95c2015dda46e2ff8f41e5fbc9bdbb"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/80c91a551b49ed035c7429393a8ce8eb720a70be6f9e5aca1fa138709ff6a6fa.webp",
+      "type": "pdf_preview_image",
+      "id": "80c91a551b49ed035c7429393a8ce8eb720a70be6f9e5aca1fa138709ff6a6fa"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77.webp",
+      "type": "tool_image",
+      "id": "8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80.webp",
+      "type": "tool_image",
+      "id": "3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp",
+      "type": "tool_image",
+      "id": "c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp",
+      "type": "tool_image",
+      "id": "7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/f78f06c441581b8e7f0fd9d109ac310da891bc9085e2c10ade953d17d4f3f38b.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 8,
+    "materials": 5,
+    "shopping": 2,
+    "cutting_parts": 5,
+    "materials_declared": 2,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

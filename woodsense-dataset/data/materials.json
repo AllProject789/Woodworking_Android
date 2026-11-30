@@ -1,0 +1,923 @@
+{
+  "count": 115,
+  "materials": [
+    {
+      "name": "1.5\" Swivel Casters (Mounting Height 60 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1328"
+      ]
+    },
+    {
+      "name": "1.5\" Swivel Casters with Brake (Mounting Height 60 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1328"
+      ]
+    },
+    {
+      "name": "All-Purpose Glue",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1297"
+      ]
+    },
+    {
+      "name": "Aluminum Rod 13 mm × 510 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1324"
+      ]
+    },
+    {
+      "name": "Awning",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1406"
+      ]
+    },
+    {
+      "name": "Black Walnut Dowels , L30 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1336"
+      ]
+    },
+    {
+      "name": "Bolt (M12 × 90 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1032"
+      ]
+    },
+    {
+      "name": "Bolts",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1404"
+      ]
+    },
+    {
+      "name": "Bolts (M10 × 150 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1060"
+      ]
+    },
+    {
+      "name": "Brad Nails",
+      "used_in_count": 12,
+      "project_ids": [
+        "P1341",
+        "P1372",
+        "P1377",
+        "P1387",
+        "P1401",
+        "P1405",
+        "P1412",
+        "P1413",
+        "P1416",
+        "P1420",
+        "P1437"
+      ]
+    },
+    {
+      "name": "Brad Nails (20 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1018"
+      ]
+    },
+    {
+      "name": "Brad Nails (30 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1018"
+      ]
+    },
+    {
+      "name": "Brad Nails (F30)",
+      "used_in_count": 4,
+      "project_ids": [
+        "P1015",
+        "P1041",
+        "P1054",
+        "P1301"
+      ]
+    },
+    {
+      "name": "Brad Nails (F45)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1034"
+      ]
+    },
+    {
+      "name": "Brass Crossbar 1 (D6 × 220 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1221"
+      ]
+    },
+    {
+      "name": "Brass Crossbar 2 (D6 × 240 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1221"
+      ]
+    },
+    {
+      "name": "Brass Crossbar 3 (D6 × 280 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1221"
+      ]
+    },
+    {
+      "name": "Brass Screws (35 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1220"
+      ]
+    },
+    {
+      "name": "Cabinet Hinges",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1406"
+      ]
+    },
+    {
+      "name": "Canvas / Tarp (3600 × 1800)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1054"
+      ]
+    },
+    {
+      "name": "Clear Wood Wax Oil",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1220"
+      ]
+    },
+    {
+      "name": "Connecting Wood Pieces (40 × 20 × 5 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1203"
+      ]
+    },
+    {
+      "name": "Corner Braces",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1374"
+      ]
+    },
+    {
+      "name": "Corner Brackets",
+      "used_in_count": 3,
+      "project_ids": [
+        "P1372",
+        "P1412",
+        "P1416"
+      ]
+    },
+    {
+      "name": "Corrugated Steel Roofing",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1413"
+      ]
+    },
+    {
+      "name": "Cross Hinges and Screws",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1393"
+      ]
+    },
+    {
+      "name": "Cylindrical Hooks (8 × 80 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1220"
+      ]
+    },
+    {
+      "name": "Deck Screws",
+      "used_in_count": 10,
+      "project_ids": [
+        "P1390",
+        "P1391",
+        "P1396",
+        "P1406"
+      ]
+    },
+    {
+      "name": "Domino Tenons",
+      "used_in_count": 4,
+      "project_ids": [
+        "P1400",
+        "P1401",
+        "P1416",
+        "P1434"
+      ]
+    },
+    {
+      "name": "Drawer Knobs",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1422"
+      ]
+    },
+    {
+      "name": "Drawer Slides (400 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1200"
+      ]
+    },
+    {
+      "name": "Drawer Slides (500 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1200"
+      ]
+    },
+    {
+      "name": "Edge Banding",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1018"
+      ]
+    },
+    {
+      "name": "Exterior Wood Screws",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1414"
+      ]
+    },
+    {
+      "name": "Fixed Casters",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1412"
+      ]
+    },
+    {
+      "name": "Flat Plates",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1437"
+      ]
+    },
+    {
+      "name": "Geotextile Fabric",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1041"
+      ]
+    },
+    {
+      "name": "Guide Rail Clamps",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1371"
+      ]
+    },
+    {
+      "name": "Handle",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1020",
+        "P1437"
+      ]
+    },
+    {
+      "name": "Handle (C-C ≈128 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1016"
+      ]
+    },
+    {
+      "name": "Handle Screws (35 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1016"
+      ]
+    },
+    {
+      "name": "Handles",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1018",
+        "P1406"
+      ]
+    },
+    {
+      "name": "Hinges",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1341"
+      ]
+    },
+    {
+      "name": "Hinges (50 × 30 × 2 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1298"
+      ]
+    },
+    {
+      "name": "Hole center spacing ≈130 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1231"
+      ]
+    },
+    {
+      "name": "Hydraulic Lift Top Mechanism and Screws",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1393"
+      ]
+    },
+    {
+      "name": "Inset Hinges",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1018",
+        "P1200"
+      ]
+    },
+    {
+      "name": "L-Brackets (24 × 24 × 30 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1020"
+      ]
+    },
+    {
+      "name": "Landscape Fabric",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1409"
+      ]
+    },
+    {
+      "name": "Mending Plates",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1387"
+      ]
+    },
+    {
+      "name": "Metal Bracket 1 (D238 × 60 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1297"
+      ]
+    },
+    {
+      "name": "Metal Bracket 2 (D238 × 270 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1297"
+      ]
+    },
+    {
+      "name": "Metal Wine Rack (C-C ≈130 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1231"
+      ]
+    },
+    {
+      "name": "N52 Neodymium Magnet (Ø8 mm H5 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1249"
+      ]
+    },
+    {
+      "name": "Nut (M12)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1032"
+      ]
+    },
+    {
+      "name": "Nuts (M10)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1060"
+      ]
+    },
+    {
+      "name": "Outdoor Deck Screws (32 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1060",
+        "P1217"
+      ]
+    },
+    {
+      "name": "Outdoor Wood Wax Oil",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1377",
+        "P1405"
+      ]
+    },
+    {
+      "name": "Panel Nails",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1231"
+      ]
+    },
+    {
+      "name": "Picture Frame Hangers",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1249"
+      ]
+    },
+    {
+      "name": "Pin Nails",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1409"
+      ]
+    },
+    {
+      "name": "Pin Nails (F10)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1020"
+      ]
+    },
+    {
+      "name": "Plastic Wall Anchors (D6 × 40 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1301"
+      ]
+    },
+    {
+      "name": "Plastic Wall Anchors with Matching Screws",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1220",
+        "P1231"
+      ]
+    },
+    {
+      "name": "Plastic Wall Plugs and Matching Screws",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1324"
+      ]
+    },
+    {
+      "name": "Pocket Hole Plugs",
+      "used_in_count": 13,
+      "project_ids": [
+        "P1007",
+        "P1015",
+        "P1020",
+        "P1047",
+        "P1054",
+        "P1298",
+        "P1301",
+        "P1372",
+        "P1374",
+        "P1401",
+        "P1412",
+        "P1416",
+        "P1420"
+      ]
+    },
+    {
+      "name": "Pocket Hole Screws",
+      "used_in_count": 12,
+      "project_ids": [
+        "P1390",
+        "P1391",
+        "P1393",
+        "P1396",
+        "P1404",
+        "P1406",
+        "P1412"
+      ]
+    },
+    {
+      "name": "Pocket Hole Screws (32 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1220"
+      ]
+    },
+    {
+      "name": "Pocket Hole Screws (ST3.5 × 25 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1020"
+      ]
+    },
+    {
+      "name": "Pocket Hole Screws (ST3.5 × 30 mm)",
+      "used_in_count": 6,
+      "project_ids": [
+        "P1007",
+        "P1020",
+        "P1047",
+        "P1054",
+        "P1298"
+      ]
+    },
+    {
+      "name": "Pocket Screws",
+      "used_in_count": 6,
+      "project_ids": [
+        "P1372",
+        "P1374",
+        "P1401",
+        "P1416",
+        "P1420"
+      ]
+    },
+    {
+      "name": "Pocket Screws (ST3.5 × 30 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1015",
+        "P1301"
+      ]
+    },
+    {
+      "name": "Pocket Screws ST3.5 × 35 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1328"
+      ]
+    },
+    {
+      "name": "Rattan Webbing (900 × 250 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1018"
+      ]
+    },
+    {
+      "name": "River Table Epoxy Resin",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1283"
+      ]
+    },
+    {
+      "name": "Round Dowels",
+      "used_in_count": 6,
+      "project_ids": [
+        "P1390",
+        "P1391",
+        "P1393",
+        "P1401",
+        "P1404",
+        "P1414"
+      ]
+    },
+    {
+      "name": "Round Dowels (8 × 30 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1217"
+      ]
+    },
+    {
+      "name": "Round Dowels (8 × 40 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1018",
+        "P1200"
+      ]
+    },
+    {
+      "name": "Round Dowels (D8 × 40 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1006",
+        "P1221"
+      ]
+    },
+    {
+      "name": "Round Dowels , L40 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1336"
+      ]
+    },
+    {
+      "name": "Round Dowels 8 × 30 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1324"
+      ]
+    },
+    {
+      "name": "Sandpaper",
+      "used_in_count": 9,
+      "project_ids": [
+        "P1016",
+        "P1200",
+        "P1217",
+        "P1220",
+        "P1324",
+        "P1351",
+        "P1377",
+        "P1405",
+        "P1414"
+      ]
+    },
+    {
+      "name": "Sandpaper (#120, #150, #220, #320)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1249"
+      ]
+    },
+    {
+      "name": "Screws (25 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1200",
+        "P1231"
+      ]
+    },
+    {
+      "name": "Screws (30 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1200"
+      ]
+    },
+    {
+      "name": "Screws (35 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1200"
+      ]
+    },
+    {
+      "name": "Screws (50 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1200"
+      ]
+    },
+    {
+      "name": "Self-Tapping Screws",
+      "used_in_count": 21,
+      "project_ids": [
+        "P1341",
+        "P1372",
+        "P1377",
+        "P1387",
+        "P1396",
+        "P1401",
+        "P1405",
+        "P1407",
+        "P1408",
+        "P1412",
+        "P1413",
+        "P1416",
+        "P1422",
+        "P1434",
+        "P1437"
+      ]
+    },
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 10 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1020"
+      ]
+    },
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 12 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1298"
+      ]
+    },
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 15 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1007"
+      ]
+    },
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 20 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1297"
+      ]
+    },
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 25 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1034",
+        "P1037"
+      ]
+    },
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 30 mm)",
+      "used_in_count": 3,
+      "project_ids": [
+        "P1032",
+        "P1041",
+        "P1203"
+      ]
+    },
+    {
+      "name": "Self-Tapping Screws (ST3.5 × 50 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1032"
+      ]
+    },
+    {
+      "name": "Staples",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1406"
+      ]
+    },
+    {
+      "name": "Steel Legs (700 × 800 × 80 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1283"
+      ]
+    },
+    {
+      "name": "Swivel Base (D203 × 16 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1297"
+      ]
+    },
+    {
+      "name": "Swivel Casters",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1401"
+      ]
+    },
+    {
+      "name": "Swivel Casters with Brakes",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1401"
+      ]
+    },
+    {
+      "name": "Truss Head Self-Tapping Screws (ST3.5 × 15 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1283"
+      ]
+    },
+    {
+      "name": "Truss Head Self-Tapping Screws ST4 × 15 mm (For Caster Installation Only)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1328"
+      ]
+    },
+    {
+      "name": "Washers (M10)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1060"
+      ]
+    },
+    {
+      "name": "Wire Mesh",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1437"
+      ]
+    },
+    {
+      "name": "Wood Finish",
+      "used_in_count": 3,
+      "project_ids": [
+        "P1018",
+        "P1220",
+        "P1414"
+      ]
+    },
+    {
+      "name": "Wood Finish and Wood Sealer",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1016"
+      ]
+    },
+    {
+      "name": "Wood Glue",
+      "used_in_count": 21,
+      "project_ids": [
+        "P1006",
+        "P1018",
+        "P1020",
+        "P1034",
+        "P1037",
+        "P1041",
+        "P1047",
+        "P1054",
+        "P1200",
+        "P1203",
+        "P1217",
+        "P1220",
+        "P1249",
+        "P1324",
+        "P1341",
+        "P1409",
+        "P1412",
+        "P1414",
+        "P1420",
+        "P1422",
+        "P1434"
+      ]
+    },
+    {
+      "name": "Wood Screws (32 mm)",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1018"
+      ]
+    },
+    {
+      "name": "Wood Screws (50 mm)",
+      "used_in_count": 2,
+      "project_ids": [
+        "P1016",
+        "P1220"
+      ]
+    },
+    {
+      "name": "Wood Sealer",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1414"
+      ]
+    },
+    {
+      "name": "Wood Sealer and Wood Finish",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1217"
+      ]
+    },
+    {
+      "name": "Wood Wax Oil",
+      "used_in_count": 4,
+      "project_ids": [
+        "P1249",
+        "P1351",
+        "P1407",
+        "P1422"
+      ]
+    },
+    {
+      "name": "Ø6 mm,L30 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1336"
+      ]
+    },
+    {
+      "name": "Ø8 mm,L40 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1336"
+      ]
+    },
+    {
+      "name": "Ø8 mm，H5 mm",
+      "used_in_count": 1,
+      "project_ids": [
+        "P1249"
+      ]
+    }
+  ]
+}

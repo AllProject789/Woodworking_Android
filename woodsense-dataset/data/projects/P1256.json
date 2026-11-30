@@ -1,0 +1,146 @@
+{
+  "id": "P1256",
+  "title": "Minimalist Wooden Cable Organizer",
+  "category": "Office",
+  "categories": [
+    "Office"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 8,
+  "estimated_time_raw": "8 hours",
+  "finished_size": {
+    "l": 170,
+    "w": 50,
+    "h": 30,
+    "raw": "170×50×30mm"
+  },
+  "wood_types": [
+    "Oak Lumber"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp"
+    },
+    {
+      "name": "Chisel",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b.webp"
+    },
+    {
+      "name": "Trim Router",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45.webp"
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp"
+    }
+  ],
+  "materials": [],
+  "shopping_list": [
+    {
+      "item": "Oak Lumber",
+      "quantity": "1",
+      "stock_size": "30×60×2400 mm"
+    }
+  ],
+  "parts": [
+    {
+      "code": "A",
+      "dimensions": null,
+      "quantity": null
+    }
+  ],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/eae7bd17673f6cb216ca14443c5df1a964ad7145396091f80536ba11f87d4fe7.webp",
+      "type": "main_image",
+      "id": "eae7bd17673f6cb216ca14443c5df1a964ad7145396091f80536ba11f87d4fe7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/e93fd9967094e81867abab2058fda354298546ee150e50db1b2b1ec1baa36c1a.webp",
+      "type": "pdf_preview_image",
+      "id": "e93fd9967094e81867abab2058fda354298546ee150e50db1b2b1ec1baa36c1a"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b.webp",
+      "type": "tool_image",
+      "id": "75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45.webp",
+      "type": "tool_image",
+      "id": "6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp",
+      "type": "tool_image",
+      "id": "323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/2befde1e6e52103205ab89f1f2d859d09712a36b496f09b596a8a595eb7f271e.webp",
+      "type": "part_image",
+      "id": "2befde1e6e52103205ab89f1f2d859d09712a36b496f09b596a8a595eb7f271e"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/fe41027ca1acd0195f9968439eea1cf829865ab78c83ff5f129775bf8c4d9c19.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 6,
+    "materials": 0,
+    "shopping": 1,
+    "cutting_parts": 1,
+    "materials_declared": 0,
+    "shopping_declared": 1
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "none",
+    "shopping_list": "device_ui",
+    "parts": "api_capture",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

@@ -1,0 +1,213 @@
+{
+  "id": "P1217",
+  "title": "Tapered Wooden Garden Planter",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor",
+    "Garden & Plants"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 12,
+  "estimated_time_raw": "12 hours",
+  "finished_size": {
+    "l": 510,
+    "w": 510,
+    "h": 846,
+    "raw": "510×510×846mm"
+  },
+  "wood_types": [
+    "Pine"
+  ],
+  "tools": [
+    {
+      "name": "Panel Saw",
+      "image_url": null
+    },
+    {
+      "name": "Circular Saw",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Wood Router",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Try Square",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Screwdriver",
+      "image_url": null
+    },
+    {
+      "name": "Protractor",
+      "image_url": null
+    },
+    {
+      "name": "Chisel",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Round Dowels (8 × 30 mm)",
+      "quantity": "32",
+      "spec": "8 × 30 mm"
+    },
+    {
+      "name": "Outdoor Deck Screws (32 mm)",
+      "quantity": "48",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Round Dowels (8 × 30 mm)",
+      "quantity": null,
+      "spec": "8 × 30 mm"
+    },
+    {
+      "name": "Wood Glue",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Wood Sealer and Wood Finish",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Sandpaper",
+      "quantity": null,
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pine",
+      "quantity": "2",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "2",
+      "stock_size": "25×100×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "4",
+      "stock_size": "25×150×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "2",
+      "stock_size": "40×40×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/9bb06e37231e1ad07e7abf1eee7c203a2c63d89e436f5c08a48062d5be2ebae5.webp",
+      "type": "main_image",
+      "id": "9bb06e37231e1ad07e7abf1eee7c203a2c63d89e436f5c08a48062d5be2ebae5"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/dc6feca62d2fab2b4fb1cc23214d1124bbc815d6a50fbf400f8c747e45d61135.webp",
+      "type": "pdf_preview_image",
+      "id": "dc6feca62d2fab2b4fb1cc23214d1124bbc815d6a50fbf400f8c747e45d61135"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/69c82c9d98bf3bfb962f70ada8dc8991639d6e7d11235f7d6fb8ccf3a1609ee8.webp",
+      "type": "pdf_preview_image",
+      "id": "69c82c9d98bf3bfb962f70ada8dc8991639d6e7d11235f7d6fb8ccf3a1609ee8"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77.webp",
+      "type": "tool_image",
+      "id": "8f48141eb9f9381e2433e288667aec1d9038887352f4ccee61160541ad653b77"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/124a96613fa24104bb1c81e2cb497e25ecdb7c11c6466299984f298f16b89f22.webp",
+      "type": "tool_image",
+      "id": "124a96613fa24104bb1c81e2cb497e25ecdb7c11c6466299984f298f16b89f22"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp",
+      "type": "tool_image",
+      "id": "4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736.webp",
+      "type": "tool_image",
+      "id": "654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/content/asset/0a70aba0-3858-446f-be37-ddffbab407c5.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 10,
+    "materials": 6,
+    "shopping": 4,
+    "cutting_parts": 4,
+    "materials_declared": 4,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

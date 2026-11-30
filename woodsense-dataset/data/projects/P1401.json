@@ -1,0 +1,220 @@
+{
+  "id": "P1401",
+  "title": "Mobile Woodworking Workbench With Tool Stations",
+  "category": "Woodworking Studio",
+  "categories": [
+    "Woodworking Studio"
+  ],
+  "difficulty": "Advanced",
+  "estimated_time_hours": 40,
+  "estimated_time_raw": "40 hours",
+  "finished_size": {
+    "l": 2400,
+    "w": 900,
+    "h": 900,
+    "raw": "2400×900×900mm"
+  },
+  "wood_types": [
+    "Pine",
+    "Plywood"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": null
+    },
+    {
+      "name": "Domino Joiner",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Nail Gun",
+      "image_url": null
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pocket Screws",
+      "quantity": "130",
+      "spec": "ST3.5 × 30 mm"
+    },
+    {
+      "name": "Pocket Hole Plugs",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Round Dowels",
+      "quantity": "3",
+      "spec": "D8 × 40 mm"
+    },
+    {
+      "name": "Domino Tenons",
+      "quantity": "57",
+      "spec": "8 × 40 × 26 mm"
+    },
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "32",
+      "spec": null
+    },
+    {
+      "name": "Swivel Casters with Brakes",
+      "quantity": "4",
+      "spec": null
+    },
+    {
+      "name": "Swivel Casters",
+      "quantity": "2",
+      "spec": null
+    },
+    {
+      "name": "Swivel Casters",
+      "quantity": "24",
+      "spec": "ST4 × 16 mm"
+    },
+    {
+      "name": "Brad Nails",
+      "quantity": "Several",
+      "spec": "F30"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Plywood",
+      "quantity": "4",
+      "stock_size": "2440×1220×18 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "1",
+      "stock_size": "2440×1220×30 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "7",
+      "stock_size": "100×100×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/84fe841c4a60286b0a6349d75da16b07f1a386996437d144701ab97c95758fa8.webp",
+      "type": "main_image",
+      "id": "84fe841c4a60286b0a6349d75da16b07f1a386996437d144701ab97c95758fa8"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ebd4316b186319aa8b7f0383263c84ea42b60393d7b20eab342fbbe5b58dfc9d.webp",
+      "type": "pdf_preview_image",
+      "id": "ebd4316b186319aa8b7f0383263c84ea42b60393d7b20eab342fbbe5b58dfc9d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fc292d05e8e88fc1305c3032b16d213a993be6bfdcf749d8db0ba69505a942b2.webp",
+      "type": "pdf_preview_image",
+      "id": "fc292d05e8e88fc1305c3032b16d213a993be6bfdcf749d8db0ba69505a942b2"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80.webp",
+      "type": "tool_image",
+      "id": "3be3786c2e88bc2d194ecb81aee979c1ebcf230ec1167914d0c04f662ba4cd80"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp",
+      "type": "tool_image",
+      "id": "c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923.webp",
+      "type": "tool_image",
+      "id": "f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp",
+      "type": "tool_image",
+      "id": "323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/84fe841c4a60286b0a6349d75da16b07f1a386996437d144701ab97c95758fa8.webp",
+      "type": "cover_image",
+      "id": "84fe841c4a60286b0a6349d75da16b07f1a386996437d144701ab97c95758fa8"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/7ba7ff1138a8bbdc110e1c4097d7c8b6632ee4122c385a04c812862a10c82c48.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 8,
+    "materials": 9,
+    "shopping": 3,
+    "cutting_parts": 4,
+    "materials_declared": 10,
+    "shopping_declared": 3
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

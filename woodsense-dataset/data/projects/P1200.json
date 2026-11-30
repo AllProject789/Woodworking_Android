@@ -1,0 +1,196 @@
+{
+  "id": "P1200",
+  "title": "Multi-Function Woodworking Workbench",
+  "category": "Woodworking Studio",
+  "categories": [
+    "Woodworking Studio"
+  ],
+  "difficulty": "Advanced",
+  "estimated_time_hours": 32,
+  "estimated_time_raw": "32 hours",
+  "finished_size": {
+    "l": 2210,
+    "w": 1200,
+    "h": 880,
+    "raw": "2210×1200×880mm"
+  },
+  "wood_types": [
+    "Birch Plywood",
+    "Black Walnut"
+  ],
+  "tools": [
+    {
+      "name": "Table Saw",
+      "image_url": null
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Wood Router",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Screwdriver",
+      "image_url": null
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Try Square",
+      "image_url": null
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": null
+    },
+    {
+      "name": "Spirit Level",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Power Sander",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Screws (50 mm)",
+      "quantity": "1 box",
+      "spec": "50 mm"
+    },
+    {
+      "name": "Screws (35 mm)",
+      "quantity": "1 box",
+      "spec": "35 mm"
+    },
+    {
+      "name": "Screws (30 mm)",
+      "quantity": "1 box",
+      "spec": "30 mm"
+    },
+    {
+      "name": "Screws (25 mm)",
+      "quantity": "1 box",
+      "spec": "25 mm"
+    },
+    {
+      "name": "Round Dowels (8 × 40 mm)",
+      "quantity": "6",
+      "spec": "8 × 40 mm"
+    },
+    {
+      "name": "Drawer Slides (500 mm)",
+      "quantity": "5 pairs",
+      "spec": "500 mm"
+    },
+    {
+      "name": "Drawer Slides (400 mm)",
+      "quantity": "3 pairs",
+      "spec": "400 mm"
+    },
+    {
+      "name": "Inset Hinges",
+      "quantity": "4",
+      "spec": null
+    },
+    {
+      "name": "Sandpaper",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Wood Glue",
+      "quantity": null,
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Black Walnut",
+      "quantity": "2",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Birch Plywood",
+      "quantity": "2",
+      "stock_size": "2440×1220×15 mm"
+    },
+    {
+      "item": "Birch Plywood",
+      "quantity": "6",
+      "stock_size": "2440×1220×18 mm"
+    },
+    {
+      "item": "Birch Plywood",
+      "quantity": "1",
+      "stock_size": "2440×1220×20 mm"
+    },
+    {
+      "item": "Birch Plywood",
+      "quantity": "2",
+      "stock_size": "2440×1220×30 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/cd9d68bf4eca262906a0366de3bd5788281487b2afd3816347e5135034f7b525.webp",
+      "type": "main_image",
+      "id": "cd9d68bf4eca262906a0366de3bd5788281487b2afd3816347e5135034f7b525"
+    }
+  ],
+  "pdf_plan": {
+    "url": null,
+    "available": false
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 12,
+    "materials": 10,
+    "shopping": 5,
+    "cutting_parts": 3,
+    "materials_declared": 9,
+    "shopping_declared": 3
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "none",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

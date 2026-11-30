@@ -1,0 +1,174 @@
+{
+  "id": "P1283",
+  "title": "Epoxy Resin River Dining Table",
+  "category": "Living Room",
+  "categories": [
+    "Living Room"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 20,
+  "estimated_time_raw": "20 hours",
+  "finished_size": {
+    "l": 1800,
+    "w": 900,
+    "h": 750,
+    "raw": "1800×900×750mm"
+  },
+  "wood_types": [
+    "Walnut Lumber"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Table Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae.webp"
+    },
+    {
+      "name": "Chisel",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b.webp"
+    },
+    {
+      "name": "Power Planer",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/d6f764477a2846bfa9fbefd219ae6231b0fea6fe079eea0ddd95b5800b6aec4e.webp"
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp"
+    },
+    {
+      "name": "Power Sander",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9.webp"
+    },
+    {
+      "name": "Spirit Level",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/6f56d852f111b9ea022b6f27903138b79fb54cac6ed4ca7e315e1a8e7b474518.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "River Table Epoxy Resin",
+      "quantity": "1",
+      "spec": null
+    },
+    {
+      "name": "Steel Legs (700 × 800 × 80 mm)",
+      "quantity": "2",
+      "spec": "700 × 800 × 80 mm"
+    },
+    {
+      "name": "Truss Head Self-Tapping Screws (ST3.5 × 15 mm)",
+      "quantity": "16",
+      "spec": "ST3.5 × 15 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Walnut Lumber",
+      "quantity": "1",
+      "stock_size": "2440×1220×50 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/0d6726f75f89aaced4bf72b4dd254042ecb2f762c70d6404ce2722fce1beed5a.webp",
+      "type": "main_image",
+      "id": "0d6726f75f89aaced4bf72b4dd254042ecb2f762c70d6404ce2722fce1beed5a"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fee29a0caa16f73d5dbfaba746c473b7fbd2b00167bdcd887b86cf5e9b23a30c.webp",
+      "type": "pdf_preview_image",
+      "id": "fee29a0caa16f73d5dbfaba746c473b7fbd2b00167bdcd887b86cf5e9b23a30c"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/1d02b80290c9d68e772195c5b69c7ab759dddf42c95ec3f77065e0506999559f.webp",
+      "type": "pdf_preview_image",
+      "id": "1d02b80290c9d68e772195c5b69c7ab759dddf42c95ec3f77065e0506999559f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae.webp",
+      "type": "tool_image",
+      "id": "7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b.webp",
+      "type": "tool_image",
+      "id": "75bf55afeeb0d16ad01d4e9732a5b8b10d6be23eba57ad52ef8e7819426b132b"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/d6f764477a2846bfa9fbefd219ae6231b0fea6fe079eea0ddd95b5800b6aec4e.webp",
+      "type": "tool_image",
+      "id": "d6f764477a2846bfa9fbefd219ae6231b0fea6fe079eea0ddd95b5800b6aec4e"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp",
+      "type": "tool_image",
+      "id": "7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9.webp",
+      "type": "tool_image",
+      "id": "f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6f56d852f111b9ea022b6f27903138b79fb54cac6ed4ca7e315e1a8e7b474518.webp",
+      "type": "tool_image",
+      "id": "6f56d852f111b9ea022b6f27903138b79fb54cac6ed4ca7e315e1a8e7b474518"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/e1616f77397bcbb637f9a811e07521f30a981fd120891e3a3e1bf9dc7367169d.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 8,
+    "materials": 3,
+    "shopping": 1,
+    "cutting_parts": 1,
+    "materials_declared": 1,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

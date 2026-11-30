@@ -1,0 +1,176 @@
+{
+  "id": "P1015",
+  "title": "Slatted Wooden Boot Tray",
+  "category": "Entryway",
+  "categories": [
+    "Entryway",
+    "Outdoor"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 4,
+  "estimated_time_raw": "4 hours",
+  "finished_size": {
+    "l": 940,
+    "w": 340,
+    "h": 40,
+    "raw": "940×340×40mm"
+  },
+  "wood_types": [
+    "Pine Lumber"
+  ],
+  "tools": [
+    {
+      "name": "Panel Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp"
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Nail Gun",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923.webp"
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pocket Screws (ST3.5 × 30 mm)",
+      "quantity": "8",
+      "spec": "ST3.5 × 30 mm"
+    },
+    {
+      "name": "Pocket Hole Plugs",
+      "quantity": "8",
+      "spec": null
+    },
+    {
+      "name": "Brad Nails (F30)",
+      "quantity": "several",
+      "spec": "F30"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pine Lumber",
+      "quantity": "4",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Pine Lumber",
+      "quantity": "2",
+      "stock_size": "20×40×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/edf31ca8e6d9e23922d30b794a0530a1bc24d2daeab70310357ecc0096dcf0f5.webp",
+      "type": "main_image",
+      "id": "edf31ca8e6d9e23922d30b794a0530a1bc24d2daeab70310357ecc0096dcf0f5"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b48bb9dc369eb4830788ae541b0dc506480d35a9a7d823b95e42cb63e458c6f0.webp",
+      "type": "pdf_preview_image",
+      "id": "b48bb9dc369eb4830788ae541b0dc506480d35a9a7d823b95e42cb63e458c6f0"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/19329080096747cec28bbf3d3bea0ab53716ead71fb0eb0dec541688781f2218.webp",
+      "type": "pdf_preview_image",
+      "id": "19329080096747cec28bbf3d3bea0ab53716ead71fb0eb0dec541688781f2218"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp",
+      "type": "tool_image",
+      "id": "c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923.webp",
+      "type": "tool_image",
+      "id": "f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp",
+      "type": "tool_image",
+      "id": "323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/edf31ca8e6d9e23922d30b794a0530a1bc24d2daeab70310357ecc0096dcf0f5.webp",
+      "type": "cover_image",
+      "id": "edf31ca8e6d9e23922d30b794a0530a1bc24d2daeab70310357ecc0096dcf0f5"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/d0dd864d565f192a0cbb78e2a4fed97697b07152fde4603deb0c0cbd32a425d0.pdf",
+    "available": true
+  },
+  "video": {
+    "available": true,
+    "url": null
+  },
+  "counts": {
+    "tools": 7,
+    "materials": 3,
+    "shopping": 2,
+    "cutting_parts": null,
+    "materials_declared": 4,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": true
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "api_capture",
+    "shopping_list": "device_ui",
+    "parts": "unobserved",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

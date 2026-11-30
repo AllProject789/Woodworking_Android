@@ -1,0 +1,184 @@
+{
+  "id": "P1437",
+  "title": "Simple Outdoor Wooden Chicken Coop",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 24,
+  "estimated_time_raw": "24 hours",
+  "finished_size": null,
+  "wood_types": [],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": null
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Trim Router",
+      "image_url": null
+    },
+    {
+      "name": "Nail Gun",
+      "image_url": null
+    },
+    {
+      "name": "Domino Joiner",
+      "image_url": null
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "76",
+      "spec": null
+    },
+    {
+      "name": "Flat Plates",
+      "quantity": "4",
+      "spec": null
+    },
+    {
+      "name": "Wire Mesh",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "114",
+      "spec": null
+    },
+    {
+      "name": "Handle",
+      "quantity": "1",
+      "spec": null
+    },
+    {
+      "name": "Brad Nails",
+      "quantity": null,
+      "spec": null
+    }
+  ],
+  "shopping_list": [],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/content/asset/ebce1447-57cf-4aa4-aa16-f4bfcf1b1e92.webp",
+      "type": "main_image",
+      "id": "ab911354c6aff900dae3dc364e2ff7e6df5e378c91c197268c99957835ccd663"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/content/asset/326093f7-ec15-4b5f-bb56-86a786d687ab.webp",
+      "type": "main_image",
+      "id": "ab5953b687689355a6027d50297d42fafed5bade964986935d4e1023ea165b61"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/content/asset/a9c6c985-268a-484b-9f15-e2947ad35663.webp",
+      "type": "pdf_preview_image",
+      "id": "1626ae4a3132ca4f71ea80586e42960f7ed84277544413ef38d4df3d32df9ba4"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/content/asset/6961cae9-43a0-48d4-897a-e9fd6158b85e.webp",
+      "type": "pdf_preview_image",
+      "id": "44c66cdba914ad92335530d9844c9888525aa15b2710f80deaeedb455e0eac90"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp",
+      "type": "tool_image",
+      "id": "c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45.webp",
+      "type": "tool_image",
+      "id": "6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/content/asset/a50bc5ee-44f8-4905-8b53-0f68c5f119e5.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 10,
+    "materials": 6,
+    "shopping": 0,
+    "cutting_parts": 6,
+    "materials_declared": 3,
+    "shopping_declared": 0
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": false,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "none",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

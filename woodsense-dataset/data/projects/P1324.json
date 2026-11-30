@@ -1,0 +1,183 @@
+{
+  "id": "P1324",
+  "title": "Modern Bathroom Wall Shelf",
+  "category": "Bathroom",
+  "categories": [
+    "Bathroom",
+    "Storage"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 12,
+  "estimated_time_raw": "12 hours",
+  "finished_size": {
+    "l": 530,
+    "w": 350,
+    "h": 420,
+    "raw": "530×350×420mm"
+  },
+  "wood_types": [
+    "Cherry",
+    "420 × 40 × 20 mm",
+    "Cherry",
+    "470 × 40 × 20 mm",
+    "Cherry",
+    "290 × 40 × 20 mm",
+    "Cherry",
+    "355 × 40 × 20 mm"
+  ],
+  "tools": [
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Try Square",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp"
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp"
+    },
+    {
+      "name": "Screwdriver",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Round Dowels 8 × 30 mm",
+      "quantity": "32",
+      "spec": "8 × 30 mm"
+    },
+    {
+      "name": "Sandpaper",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Wood Glue",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Plastic Wall Plugs and Matching Screws",
+      "quantity": "4",
+      "spec": null
+    },
+    {
+      "name": "Aluminum Rod 13 mm × 510 mm",
+      "quantity": "1",
+      "spec": "13 mm x 510 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Cherry",
+      "quantity": "4",
+      "stock_size": "20×40×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/e0c54a2345478e0e6b7371e44755762564fa130051b65b4127f3afd5a3f6bd5f.webp",
+      "type": "main_image",
+      "id": "e0c54a2345478e0e6b7371e44755762564fa130051b65b4127f3afd5a3f6bd5f"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/dab5a5263202b60d86a77e5bb38569e40f6b99f6aa3fa2bbccb79989b0e982e5.webp",
+      "type": "pdf_preview_image",
+      "id": "dab5a5263202b60d86a77e5bb38569e40f6b99f6aa3fa2bbccb79989b0e982e5"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7ae459fe685495c7140edb39b6576179c9ef0514daa7996670e2cf17b6d26efe.webp",
+      "type": "pdf_preview_image",
+      "id": "7ae459fe685495c7140edb39b6576179c9ef0514daa7996670e2cf17b6d26efe"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp",
+      "type": "tool_image",
+      "id": "4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp",
+      "type": "tool_image",
+      "id": "7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736.webp",
+      "type": "tool_image",
+      "id": "654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/content/asset/8e2c2508-8ee8-4498-9983-019016daf8d4.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 7,
+    "materials": 5,
+    "shopping": 1,
+    "cutting_parts": 3,
+    "materials_declared": 2,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

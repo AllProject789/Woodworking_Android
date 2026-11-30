@@ -1,0 +1,171 @@
+{
+  "id": "P1328",
+  "title": "Modern Mobile A-Frame Bookshelf",
+  "category": "Living Room",
+  "categories": [
+    "Living Room",
+    "Storage"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 8,
+  "estimated_time_raw": "8 hours",
+  "finished_size": {
+    "l": 900,
+    "w": 415,
+    "h": 740,
+    "raw": "900×415×740mm"
+  },
+  "wood_types": [
+    "Walnut",
+    "680 × 80 × 18 mm",
+    "Walnut",
+    "760 × 80 × 18 mm",
+    "Walnut",
+    "864 × 200 × 18 mm",
+    "Walnut",
+    "864 × 300 × 18 mm",
+    "Walnut",
+    "864 × 415 × 18 mm"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp"
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pocket Screws ST3.5 × 35 mm",
+      "quantity": "24",
+      "spec": "ST3.5 × 35 mm"
+    },
+    {
+      "name": "1.5\" Swivel Casters with Brake (Mounting Height 60 mm)",
+      "quantity": "2",
+      "spec": "1.5\""
+    },
+    {
+      "name": "1.5\" Swivel Casters (Mounting Height 60 mm)",
+      "quantity": "2",
+      "spec": "1.5\""
+    },
+    {
+      "name": "Truss Head Self-Tapping Screws ST4 × 15 mm (For Caster Installation Only)",
+      "quantity": "16",
+      "spec": "ST4 × 15 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Walnut",
+      "quantity": "1",
+      "stock_size": "2440×1220×18 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/a6748884e8c7d4f4ab621093146d669caf5bb2d9744d2c5aac742f0c2c99aada.webp",
+      "type": "main_image",
+      "id": "a6748884e8c7d4f4ab621093146d669caf5bb2d9744d2c5aac742f0c2c99aada"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/09329406858fc603d97ee036b0c68d60e52e6c545709feeb7f5c57bf27f55510.webp",
+      "type": "pdf_preview_image",
+      "id": "09329406858fc603d97ee036b0c68d60e52e6c545709feeb7f5c57bf27f55510"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c12d28aa96b1a91c45c255c1ee299331e51d79e66b784e7fe139161571bc22db.webp",
+      "type": "pdf_preview_image",
+      "id": "c12d28aa96b1a91c45c255c1ee299331e51d79e66b784e7fe139161571bc22db"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f.webp",
+      "type": "tool_image",
+      "id": "323f5c0b5879fa5f1a1a2a8c3957eaddab89d567afe6ab863eef2087b3a8b25f"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/fcc97fa3362bcab250b9ee405678bd2f812aaa88f1d633089f729649ff92d6b8.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 6,
+    "materials": 4,
+    "shopping": 1,
+    "cutting_parts": 2,
+    "materials_declared": 0,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "api_capture",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

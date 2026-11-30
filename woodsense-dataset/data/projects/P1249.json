@@ -1,0 +1,209 @@
+{
+  "id": "P1249",
+  "title": "Wall-Mounted Magnetic Knife Rack",
+  "category": "Kitchen",
+  "categories": [
+    "Kitchen",
+    "Storage"
+  ],
+  "difficulty": "Advanced",
+  "estimated_time_hours": 12,
+  "estimated_time_raw": "12 hours",
+  "finished_size": {
+    "l": 304,
+    "w": 127,
+    "h": 20,
+    "raw": "304×127×20mm"
+  },
+  "wood_types": [
+    "Black Walnut",
+    "White Oak"
+  ],
+  "tools": [
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Thickness Planer",
+      "image_url": null
+    },
+    {
+      "name": "Table Saw",
+      "image_url": null
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": null
+    },
+    {
+      "name": "Drill Press",
+      "image_url": null
+    },
+    {
+      "name": "Power Sander",
+      "image_url": null
+    },
+    {
+      "name": "Trim Router",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Try Square",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Wood Glue",
+      "quantity": "1",
+      "spec": null
+    },
+    {
+      "name": "Sandpaper (#120, #150, #220, #320)",
+      "quantity": "4",
+      "spec": "#120 #150 #220 #320"
+    },
+    {
+      "name": "N52 Neodymium Magnet (Ø8 mm H5 mm)",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Ø8 mm，H5 mm",
+      "quantity": "14",
+      "spec": null
+    },
+    {
+      "name": "Picture Frame Hangers",
+      "quantity": "2",
+      "spec": null
+    },
+    {
+      "name": "Wood Wax Oil",
+      "quantity": "1",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "White Oak",
+      "quantity": "1",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Black Walnut",
+      "quantity": "1",
+      "stock_size": "25×50×2400 mm"
+    },
+    {
+      "item": "Black Walnut",
+      "quantity": "1",
+      "stock_size": "30×60×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/1af7717e2ac9830b38b4dd77980bd3bce183ea40f79e14afce751d69f2ce2563.webp",
+      "type": "main_image",
+      "id": "1af7717e2ac9830b38b4dd77980bd3bce183ea40f79e14afce751d69f2ce2563"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/9973ebf260c8c7331c093c1d0ef5af5319af071e46a961004dde4f1ab7434814.webp",
+      "type": "pdf_preview_image",
+      "id": "9973ebf260c8c7331c093c1d0ef5af5319af071e46a961004dde4f1ab7434814"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/5f61f039c2ff94913997ffbd44890a850a91664314a5a5307bcb2fd9b992d691.webp",
+      "type": "pdf_preview_image",
+      "id": "5f61f039c2ff94913997ffbd44890a850a91664314a5a5307bcb2fd9b992d691"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/1fbb92ba928a25e4dbff57ffdf1389ca55dadad090e5637b0ad079af9d116b5a.webp",
+      "type": "tool_image",
+      "id": "1fbb92ba928a25e4dbff57ffdf1389ca55dadad090e5637b0ad079af9d116b5a"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae.webp",
+      "type": "tool_image",
+      "id": "7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp",
+      "type": "tool_image",
+      "id": "7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/37d6a7dee11e9a5de9d83cd4d4a47e784aaec396cc91ebf022abac3a6d3d62c8.webp",
+      "type": "tool_image",
+      "id": "37d6a7dee11e9a5de9d83cd4d4a47e784aaec396cc91ebf022abac3a6d3d62c8"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9.webp",
+      "type": "tool_image",
+      "id": "f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/00e855fd1b0776eec3f3d4e85d9c58886379208840241e7e61d78a4cbb9a2ad5.webp",
+      "type": "tool_image",
+      "id": "00e855fd1b0776eec3f3d4e85d9c58886379208840241e7e61d78a4cbb9a2ad5"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45.webp",
+      "type": "tool_image",
+      "id": "6b9df84f31d5b90ba20ebbf9e9bd29ec821cd07ebe8145a6431b03e884865c45"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/957491b99735fe4b3f6abc8657fa92400a9e9f6403a247419d8ef666d86e7675.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 10,
+    "materials": 6,
+    "shopping": 3,
+    "cutting_parts": 1,
+    "materials_declared": 7,
+    "shopping_declared": 3
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

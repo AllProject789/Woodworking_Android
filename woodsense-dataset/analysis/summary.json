@@ -1,0 +1,214 @@
+{
+  "generated": "2026-11-30",
+  "project_count": 55,
+  "field_coverage_of_55": {
+    "category": 55,
+    "difficulty": 55,
+    "estimated_time_hours": 55,
+    "finished_size": 54,
+    "wood_types": 54,
+    "tools": 55,
+    "materials": 54,
+    "shopping_list": 54,
+    "parts": 1,
+    "images": 55,
+    "pdf_plan": 53
+  },
+  "provenance_breakdown": {
+    "metadata": {
+      "device_ui": 55
+    },
+    "category": {
+      "api_capture": 55
+    },
+    "tools": {
+      "device_ui+api_images": 27,
+      "device_ui": 28
+    },
+    "materials": {
+      "none": 1,
+      "api_capture": 10,
+      "device_ui": 44
+    },
+    "shopping_list": {
+      "device_ui": 54,
+      "none": 1
+    },
+    "parts": {
+      "api_capture": 1,
+      "unobserved": 9,
+      "not_collected_copyright_gated": 45
+    },
+    "images": {
+      "api_capture": 55
+    },
+    "pdf_plan": {
+      "api_capture": 53,
+      "none": 2
+    },
+    "construction_steps": {
+      "not_collected_copyright_gated": 55
+    },
+    "note": {
+      "shares exact catalogue title 'Minimalist Slatted Outdoor Chair' with the other; search cannot disambiguate — item values may belong to either project": 2
+    }
+  },
+  "by_category": {
+    "Storage": 24,
+    "Outdoor": 24,
+    "Living Room": 11,
+    "Woodworking Studio": 6,
+    "Kitchen": 6,
+    "Office": 5,
+    "Entryway": 5,
+    "Bedroom": 5,
+    "Kid Space": 5,
+    "Bathroom": 4,
+    "Garden & Plants": 4,
+    "Decor": 3
+  },
+  "by_difficulty": {
+    "Moderate": 23,
+    "Easy": 20,
+    "Advanced": 12
+  },
+  "by_time_bucket": {
+    "5–12h": 22,
+    "13–40h": 28,
+    "≤4h": 2,
+    ">40h": 3
+  },
+  "distinct_tools": 38,
+  "distinct_materials": 115,
+  "distinct_wood_types": 74,
+  "top_tools": {
+    "Carpenter's Pencil": 55,
+    "Tape Measure": 54,
+    "Power Drill": 50,
+    "Miter Saw": 33,
+    "Panel Saw": 31,
+    "Sandpaper": 27,
+    "Nail Gun": 22,
+    "Pocket-Hole Jig": 21,
+    "Woodworking Clamp": 18,
+    "Trim Router": 16,
+    "Try Square": 15,
+    "Chisel": 13,
+    "Table Saw": 13,
+    "Screwdriver": 12,
+    "Jigsaw": 10
+  },
+  "top_materials": {
+    "Wood Glue": 21,
+    "Self-Tapping Screws": 21,
+    "Pocket Hole Plugs": 13,
+    "Brad Nails": 12,
+    "Pocket Hole Screws": 12,
+    "Deck Screws": 10,
+    "Sandpaper": 9,
+    "Pocket Hole Screws (ST3.5 × 30 mm)": 6,
+    "Pocket Screws": 6,
+    "Round Dowels": 6,
+    "Brad Nails (F30)": 4,
+    "Wood Wax Oil": 4,
+    "Domino Tenons": 4,
+    "Wood Finish": 3,
+    "Self-Tapping Screws (ST3.5 × 30 mm)": 3
+  },
+  "wood_types": {
+    "Pine": 17,
+    "Plywood": 9,
+    "Pine Lumber": 6,
+    "Black Walnut": 5,
+    "Walnut": 5,
+    "White Oak": 4,
+    "Cherry": 4,
+    "Treated Pine Lumber": 3,
+    "MDF": 2,
+    "Scots Pine Lumber": 2,
+    "Birch Plywood": 2,
+    "Walnut Lumber": 2,
+    "Treated Pine": 2,
+    "Oak Lumber": 1,
+    "White Oak Veneer Plywood": 1,
+    "Pine Wood": 1,
+    "Double-Sided Melamine Faced MDF": 1,
+    "Scotch Pine Lumber": 1,
+    "Scots Pine Board": 1,
+    "Wooden Rod": 1,
+    "Pine Edge-Glued Board": 1,
+    "Finger Joint Board": 1,
+    "Walnut Edge-Glued Panel": 1,
+    "Pine Board": 1,
+    "Ash": 1,
+    "White Oak Edge-Glued Panel": 1,
+    "Red Oak": 1,
+    "Red Oak Lumber": 1,
+    "Red Oak and Maple Lumber": 1,
+    "420 × 40 × 20 mm": 1,
+    "470 × 40 × 20 mm": 1,
+    "290 × 40 × 20 mm": 1,
+    "355 × 40 × 20 mm": 1,
+    "680 × 80 × 18 mm": 1,
+    "760 × 80 × 18 mm": 1,
+    "864 × 200 × 18 mm": 1,
+    "864 × 300 × 18 mm": 1,
+    "864 × 415 × 18 mm": 1,
+    "Pressure-Treated Pine Lumber (2000 × 100 × 50 mm)": 1,
+    "Pressure-Treated Pine Lumber (350 × 150 × 50 mm)": 1,
+    "Other Pressure-Treated Wood Lumber (700 × 100 × 50 mm)": 1,
+    "Pressure-Treated Pine Lumber (600 × 100 × 50 mm)": 1,
+    "Pressure-Treated Pine Lumber (100 × 50 × 50 mm)": 1,
+    "Pressure-Treated Pine Lumber (1800 × 150 × 50 mm)": 1,
+    "Treated Pine Board": 1,
+    "Treated Pine Lumber (1950 × 600 × 80 mm)": 1,
+    "Treated Pine Board (1950 × 250 × 25 mm)": 1,
+    "Treated Pine Board (2000 × 300 × 25 mm)": 1,
+    "Treated Pine Board (850 × 80 × 25 mm)": 1,
+    "Treated Pine Board (350 × 150 × 50 mm)": 1,
+    "Treated Pine Board (820 × 100 × 100 mm)": 1,
+    "Treated Pine Lumber (1330 × 100 × 50 mm)": 1,
+    "Treated Pine Lumber (780 × 100 × 50 mm)": 1,
+    "Treated Pine Lumber (870 × 150 × 50 mm)": 1,
+    "Pine Finger-jointed Board": 1,
+    "Pine (1000 × 80 × 80 mm)": 1,
+    "Pine (400 × 80 × 80 mm)": 1,
+    "Pine (1610 × 150 × 50 mm)": 1,
+    "Pine (2010 × 150 × 50 mm)": 1,
+    "Pine Finger Joint Board (2040 × 285 × 18 mm)": 1,
+    "Pine Finger Joint Board (1494 × 285 × 18 mm)": 1,
+    "Pine Finger Joint Board (668 × 285 × 18 mm)": 1,
+    "Pine Finger Joint Board (760 × 180 × 18 mm)": 1,
+    "Pine Finger Joint Board (564 × 100 × 18 mm)": 1,
+    "Pine Finger Joint Board (400 × 100 × 18 mm)": 1,
+    "Pine Finger Joint Board (600 × 400 × 18 mm)": 1,
+    "Pine Finger Joint Board (1525 × 80 × 15 mm)": 1,
+    "Pine Finger Joint Board (650 × 80 × 15 mm)": 1,
+    "Pine Edge-Glued Panel": 1,
+    "Pine Finger Joint Board (1850 × 300 × 18 mm)": 1,
+    "Pine Finger Joint Board (1164 × 300 × 18 mm)": 1,
+    "Pine Finger Joint Board (1850 × 1200 × 18 mm)": 1,
+    "Oak": 1,
+    "Clear Tempered Glass": 1
+  },
+  "ambiguous_projects": [
+    "P1377",
+    "P1405"
+  ],
+  "source_conflicts": [
+    {
+      "project": "P1405",
+      "field": "materials",
+      "api_only": [
+        "Wood Glue",
+        "Wood Wax Oil"
+      ],
+      "ui_only": [
+        "Brad Nails",
+        "Outdoor Wood Wax Oil",
+        "Sandpaper"
+      ],
+      "resolution": "resolved_to_device_ui (live app newer)"
+    }
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": "P1301",
+  "title": "Wall-Mounted Wooden Spice Rack",
+  "category": "Kitchen",
+  "categories": [
+    "Kitchen",
+    "Storage"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 20,
+  "estimated_time_raw": "20 hours",
+  "finished_size": {
+    "l": 740,
+    "w": 100,
+    "h": 1040,
+    "raw": "740×100×1040mm"
+  },
+  "wood_types": [
+    "Red Oak Lumber",
+    "Red Oak and Maple Lumber"
+  ],
+  "tools": [
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Panel Saw",
+      "image_url": null
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": null
+    },
+    {
+      "name": "Pocket-Hole Jig",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Woodworking Clamp",
+      "image_url": null
+    },
+    {
+      "name": "Nail Gun",
+      "image_url": null
+    },
+    {
+      "name": "Sandpaper",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Pocket Screws (ST3.5 × 30 mm)",
+      "quantity": "28",
+      "spec": "ST3.5 × 30 mm"
+    },
+    {
+      "name": "Pocket Hole Plugs",
+      "quantity": "28",
+      "spec": null
+    },
+    {
+      "name": "Brad Nails (F30)",
+      "quantity": "Several",
+      "spec": "F30"
+    },
+    {
+      "name": "Plastic Wall Anchors (D6 × 40 mm)",
+      "quantity": "4",
+      "spec": "D6 × 40 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Red Oak and Maple Lumber",
+      "quantity": "4",
+      "stock_size": "25×100×2400 mm"
+    },
+    {
+      "item": "Maple",
+      "quantity": "1",
+      "stock_size": "25×150×2400 mm"
+    },
+    {
+      "item": "Red Oak and Maple Lumber",
+      "quantity": "1",
+      "stock_size": "25×150×2400 mm"
+    },
+    {
+      "item": "Red Oak and Maple Lumber",
+      "quantity": "1",
+      "stock_size": "20×40×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ba2f955be46e074761d1bc642468c551e33ee26ab9953bd67fc3c82dbe1afae7.webp",
+      "type": "main_image",
+      "id": "ba2f955be46e074761d1bc642468c551e33ee26ab9953bd67fc3c82dbe1afae7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/2f08ee533cdb6e830d4d400567a8053827eaeb6244b6ef77b91a8636cfbf1509.webp",
+      "type": "pdf_preview_image",
+      "id": "2f08ee533cdb6e830d4d400567a8053827eaeb6244b6ef77b91a8636cfbf1509"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/5507180fca4eaed9713038f34af26d26cf90a9df27a91f956d0f5ef4daaebf02.webp",
+      "type": "pdf_preview_image",
+      "id": "5507180fca4eaed9713038f34af26d26cf90a9df27a91f956d0f5ef4daaebf02"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1.webp",
+      "type": "tool_image",
+      "id": "c1b6906a218f198fae5e6f585a0ed812cea5a49fc769e60f268b3e7fddc045d1"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641.webp",
+      "type": "tool_image",
+      "id": "7b16a8c74ff2ba9f137806973955a6c5897bf457619ce3fed27a4289073de641"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923.webp",
+      "type": "tool_image",
+      "id": "f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ba2f955be46e074761d1bc642468c551e33ee26ab9953bd67fc3c82dbe1afae7.webp",
+      "type": "cover_image",
+      "id": "ba2f955be46e074761d1bc642468c551e33ee26ab9953bd67fc3c82dbe1afae7"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/4c35eb08c2110ae60045432f97f3cd756546e7dd30acf8f49ff925a3be9ab8ba.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 9,
+    "materials": 4,
+    "shopping": 4,
+    "cutting_parts": 4,
+    "materials_declared": 5,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

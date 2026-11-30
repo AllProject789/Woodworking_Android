@@ -1,0 +1,172 @@
+{
+  "id": "P1407",
+  "title": "Slatted Wooden Entryway Shoe Rack",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor",
+    "Entryway",
+    "Storage"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 16,
+  "estimated_time_raw": "16 hours",
+  "finished_size": {
+    "l": 800,
+    "w": 318,
+    "h": 445,
+    "raw": "800×318×445mm"
+  },
+  "wood_types": [
+    "Pine"
+  ],
+  "tools": [
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Try Square",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp"
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp"
+    },
+    {
+      "name": "Table Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae.webp"
+    },
+    {
+      "name": "Power Sander",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "100",
+      "spec": "35 mm"
+    },
+    {
+      "name": "Wood Wax Oil",
+      "quantity": "1",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pine",
+      "quantity": "6",
+      "stock_size": "20×40×2400 mm"
+    },
+    {
+      "item": "Pine",
+      "quantity": "3",
+      "stock_size": "25×100×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/a46d2008c5c66674bfe31ba81b723364df278329c8dcffb4eafeb8a9c96bc3bd.webp",
+      "type": "main_image",
+      "id": "a46d2008c5c66674bfe31ba81b723364df278329c8dcffb4eafeb8a9c96bc3bd"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ec631cff43900773de169d71042e8a2305d80c9876e15264ce221215e8ced2fb.webp",
+      "type": "main_image",
+      "id": "ec631cff43900773de169d71042e8a2305d80c9876e15264ce221215e8ced2fb"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/54e88a03c2ea5a2dcac374400f7b6a957008322226b62e3d9abd43f14b2e7cf0.webp",
+      "type": "pdf_preview_image",
+      "id": "54e88a03c2ea5a2dcac374400f7b6a957008322226b62e3d9abd43f14b2e7cf0"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/9fdc88eee5db6bbbfa2a03928a08b2857e3250e232c1ca3441e5389afccb8f73.webp",
+      "type": "pdf_preview_image",
+      "id": "9fdc88eee5db6bbbfa2a03928a08b2857e3250e232c1ca3441e5389afccb8f73"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp",
+      "type": "tool_image",
+      "id": "4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae.webp",
+      "type": "tool_image",
+      "id": "7943b4ac5d8bee8749c3d9e4f2cf70d73962d87ee37bf281dc35f01ea68940ae"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9.webp",
+      "type": "tool_image",
+      "id": "f30429a3b0976ad470bdee39325cd358d6ba0100b983c5554668dbf014c5bcd9"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/a7a7087cd3d3f8cf298160c64a8c1c1db3932dc82e5ba7b6b2ee036c54bd1e65.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 7,
+    "materials": 2,
+    "shopping": 2,
+    "cutting_parts": 5,
+    "materials_declared": 2,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

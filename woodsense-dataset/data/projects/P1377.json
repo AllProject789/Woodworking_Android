@@ -1,0 +1,181 @@
+{
+  "id": "P1377",
+  "title": "Minimalist Slatted Outdoor Chair",
+  "category": "Outdoor",
+  "categories": [
+    "Outdoor"
+  ],
+  "difficulty": "Easy",
+  "estimated_time_hours": 8,
+  "estimated_time_raw": "8 hours",
+  "finished_size": {
+    "l": 635,
+    "w": 722,
+    "h": 668,
+    "raw": "635×722×668mm"
+  },
+  "wood_types": [
+    "Pine"
+  ],
+  "tools": [
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp"
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp"
+    },
+    {
+      "name": "Try Square",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp"
+    },
+    {
+      "name": "Protractor",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/dad19874ae0e17b0ae59c184338f6929560b5734475495291eaf779018b27065.webp"
+    },
+    {
+      "name": "Power Drill",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp"
+    },
+    {
+      "name": "Miter Saw",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp"
+    },
+    {
+      "name": "Nail Gun",
+      "image_url": "https://static.woodsensepro.com/app/static/v2/assets/f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923.webp"
+    }
+  ],
+  "materials": [
+    {
+      "name": "Self-Tapping Screws",
+      "quantity": "40",
+      "spec": "50 mm"
+    },
+    {
+      "name": "Brad Nails",
+      "quantity": "1",
+      "spec": "32 mm"
+    },
+    {
+      "name": "Sandpaper",
+      "quantity": "12",
+      "spec": "#80#120#180#220"
+    },
+    {
+      "name": "Outdoor Wood Wax Oil",
+      "quantity": "1",
+      "spec": null
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Pine",
+      "quantity": "5",
+      "stock_size": "20×40×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ab38c5f592bd7eb27439b813b528d8483474908e2fdd3e08f6bb5f63c8d17ce8.webp",
+      "type": "main_image",
+      "id": "ab38c5f592bd7eb27439b813b528d8483474908e2fdd3e08f6bb5f63c8d17ce8"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/a08e9dafb07511e448f328ae4d6c6736ac08ab0a1708b96030c22f659ae9a3b7.webp",
+      "type": "main_image",
+      "id": "a08e9dafb07511e448f328ae4d6c6736ac08ab0a1708b96030c22f659ae9a3b7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/8335214d77390f8abca8325569a92d00184341d521efd9ff63d07e4544e4f311.webp",
+      "type": "pdf_preview_image",
+      "id": "8335214d77390f8abca8325569a92d00184341d521efd9ff63d07e4544e4f311"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ded93e8602bf87e505a2d396df08b100dea6f122a42fc8a49fb41c3e3b2a44f0.webp",
+      "type": "pdf_preview_image",
+      "id": "ded93e8602bf87e505a2d396df08b100dea6f122a42fc8a49fb41c3e3b2a44f0"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e.webp",
+      "type": "tool_image",
+      "id": "4d6e4a9bdb5ff34a18b8b483654292a064d87cd4da1c157bca2ca30b89e97e6e"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/dad19874ae0e17b0ae59c184338f6929560b5734475495291eaf779018b27065.webp",
+      "type": "tool_image",
+      "id": "dad19874ae0e17b0ae59c184338f6929560b5734475495291eaf779018b27065"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7.webp",
+      "type": "tool_image",
+      "id": "53f35988874adf42db308b95a941c6d84c3363884c5400cbbc14dea0bcabc1f7"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923.webp",
+      "type": "tool_image",
+      "id": "f774bb4dad3ac275496985680a8d7cf36d5db0b4ead4015be85dd4ccda4ee923"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ab38c5f592bd7eb27439b813b528d8483474908e2fdd3e08f6bb5f63c8d17ce8.webp",
+      "type": "cover_image",
+      "id": "ab38c5f592bd7eb27439b813b528d8483474908e2fdd3e08f6bb5f63c8d17ce8"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/55d59f632e644b00db1dabb6ae134987eb580bd08ae4f7118eb100aaec887807.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 7,
+    "materials": 4,
+    "shopping": 1,
+    "cutting_parts": 3,
+    "materials_declared": 5,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui+api_images",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated",
+    "note": "shares exact catalogue title 'Minimalist Slatted Outdoor Chair' with the other; search cannot disambiguate — item values may belong to either project"
+  },
+  "collection_status": "AMBIGUOUS"
+}

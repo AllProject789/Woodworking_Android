@@ -1,0 +1,200 @@
+{
+  "id": "P1231",
+  "title": "Wall-Mounted Wooden Wine Rack",
+  "category": "Kitchen",
+  "categories": [
+    "Kitchen",
+    "Storage"
+  ],
+  "difficulty": "Moderate",
+  "estimated_time_hours": 8,
+  "estimated_time_raw": "8 hours",
+  "finished_size": {
+    "l": 1280,
+    "w": 60,
+    "h": 1020,
+    "raw": "1280×60×1020mm"
+  },
+  "wood_types": [
+    "Ash",
+    "MDF"
+  ],
+  "tools": [
+    {
+      "name": "Panel Saw",
+      "image_url": null
+    },
+    {
+      "name": "Jigsaw",
+      "image_url": null
+    },
+    {
+      "name": "Power Drill",
+      "image_url": null
+    },
+    {
+      "name": "Screwdriver",
+      "image_url": null
+    },
+    {
+      "name": "Carpenter's Pencil",
+      "image_url": null
+    },
+    {
+      "name": "Tape Measure",
+      "image_url": null
+    },
+    {
+      "name": "Straightedge",
+      "image_url": null
+    },
+    {
+      "name": "Shaper",
+      "image_url": null
+    },
+    {
+      "name": "Spirit Level",
+      "image_url": null
+    }
+  ],
+  "materials": [
+    {
+      "name": "Metal Wine Rack (C-C ≈130 mm)",
+      "quantity": null,
+      "spec": null
+    },
+    {
+      "name": "Hole center spacing ≈130 mm",
+      "quantity": "24",
+      "spec": null
+    },
+    {
+      "name": "Panel Nails",
+      "quantity": "6",
+      "spec": null
+    },
+    {
+      "name": "Plastic Wall Anchors with Matching Screws",
+      "quantity": "8",
+      "spec": null
+    },
+    {
+      "name": "Screws (25 mm)",
+      "quantity": "48",
+      "spec": "25 mm"
+    }
+  ],
+  "shopping_list": [
+    {
+      "item": "Ash",
+      "quantity": "2",
+      "stock_size": "30×60×2400 mm"
+    },
+    {
+      "item": "Ash",
+      "quantity": "4",
+      "stock_size": "40×60×2400 mm"
+    }
+  ],
+  "parts": [],
+  "images": [
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/5d18f8864621d383e8295ce7d0359d1a9b72f80904f09d58ddced3975c64cf8d.webp",
+      "type": "main_image",
+      "id": "5d18f8864621d383e8295ce7d0359d1a9b72f80904f09d58ddced3975c64cf8d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/1b4f0c0c3aaf98434e10951dd55191d560ba7f32935189e6444818254083ba95.webp",
+      "type": "pdf_preview_image",
+      "id": "1b4f0c0c3aaf98434e10951dd55191d560ba7f32935189e6444818254083ba95"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/48eefd924b25f06aa939ec7402d353b8f4d64036d46acfa76a498a5fe128fe38.webp",
+      "type": "pdf_preview_image",
+      "id": "48eefd924b25f06aa939ec7402d353b8f4d64036d46acfa76a498a5fe128fe38"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04.webp",
+      "type": "tool_image",
+      "id": "b32233a79af5ea4233abfbb27e2560b88d447dc730f80bcf59030fdc3bd10f04"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010.webp",
+      "type": "tool_image",
+      "id": "c32ef93edf534d2012cddd99f016233b3506acb5d4e3283973396e4963e1f010"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212.webp",
+      "type": "tool_image",
+      "id": "fa45c22f27679e9ec9dcc5ffb76343e63599177628d75a07ac0fbf1888cee212"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736.webp",
+      "type": "tool_image",
+      "id": "654135b99d7413a0899923afe52bd620896094efa1d5b75f74b3d99a4228b736"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d.webp",
+      "type": "tool_image",
+      "id": "be95996bcb7be35cd5a4270fdb914c877da47834be2a55c683d3d95f9fb8e74d"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec.webp",
+      "type": "tool_image",
+      "id": "ad02b7ca13f6b59960937bcb4c921d946d488e846326ba5c53a3aae61d2d44ec"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/1f5a73166a4301dbe58e0346d5609c1a29dc1edac874da5ea87908aa0829db9c.webp",
+      "type": "tool_image",
+      "id": "1f5a73166a4301dbe58e0346d5609c1a29dc1edac874da5ea87908aa0829db9c"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/0346322cae393718a01269363e9957d35dee355bfeb250b2f473a34c81097c80.webp",
+      "type": "tool_image",
+      "id": "0346322cae393718a01269363e9957d35dee355bfeb250b2f473a34c81097c80"
+    },
+    {
+      "url": "https://static.woodsensepro.com/app/static/v2/assets/5d18f8864621d383e8295ce7d0359d1a9b72f80904f09d58ddced3975c64cf8d.webp",
+      "type": "cover_image",
+      "id": "5d18f8864621d383e8295ce7d0359d1a9b72f80904f09d58ddced3975c64cf8d"
+    }
+  ],
+  "pdf_plan": {
+    "url": "https://static.woodsensepro.com/app/static/v2/assets/b01c55d31030a2c1ad0f274d13c0503e6d049bdf5abc164a6a3ba8a4d304c986.pdf",
+    "available": true
+  },
+  "video": {
+    "available": false,
+    "url": null
+  },
+  "counts": {
+    "tools": 9,
+    "materials": 5,
+    "shopping": 2,
+    "cutting_parts": 2,
+    "materials_declared": 9,
+    "shopping_declared": 2
+  },
+  "sections_available": {
+    "equipment": true,
+    "materials": true,
+    "shopping_list": true,
+    "cad_plans": true,
+    "cutting_list": true,
+    "guided_build": true,
+    "pdf": true,
+    "video": false
+  },
+  "provenance": {
+    "metadata": "device_ui",
+    "category": "api_capture",
+    "tools": "device_ui",
+    "materials": "device_ui",
+    "shopping_list": "device_ui",
+    "parts": "not_collected_copyright_gated",
+    "images": "api_capture",
+    "pdf_plan": "api_capture",
+    "construction_steps": "not_collected_copyright_gated"
+  },
+  "collection_status": "COMPLETED"
+}

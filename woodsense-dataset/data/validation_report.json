@@ -1,0 +1,75 @@
+{
+  "expected_ids": 55,
+  "actual_ids": 55,
+  "duplicate_ids": [],
+  "all_have_provenance": true,
+  "field_coverage_of_55": {
+    "category": 55,
+    "difficulty": 55,
+    "estimated_time_hours": 55,
+    "finished_size": 54,
+    "wood_types": 54,
+    "tools": 55,
+    "materials": 54,
+    "shopping_list": 54,
+    "parts": 1,
+    "images": 55,
+    "pdf_plan": 53
+  },
+  "provenance_breakdown": {
+    "metadata": {
+      "device_ui": 55
+    },
+    "category": {
+      "api_capture": 55
+    },
+    "tools": {
+      "device_ui+api_images": 27,
+      "device_ui": 28
+    },
+    "materials": {
+      "none": 1,
+      "api_capture": 10,
+      "device_ui": 44
+    },
+    "shopping_list": {
+      "device_ui": 54,
+      "none": 1
+    },
+    "parts": {
+      "api_capture": 1,
+      "unobserved": 9,
+      "not_collected_copyright_gated": 45
+    },
+    "images": {
+      "api_capture": 55
+    },
+    "pdf_plan": {
+      "api_capture": 53,
+      "none": 2
+    },
+    "construction_steps": {
+      "not_collected_copyright_gated": 55
+    },
+    "note": {
+      "shares exact catalogue title 'Minimalist Slatted Outdoor Chair' with the other; search cannot disambiguate — item values may belong to either project": 2
+    }
+  },
+  "source_conflicts": [
+    {
+      "project": "P1405",
+      "field": "materials",
+      "api_only": [
+        "Wood Glue",
+        "Wood Wax Oil"
+      ],
+      "ui_only": [
+        "Brad Nails",
+        "Outdoor Wood Wax Oil",
+        "Sandpaper"
+      ],
+      "resolution": "resolved_to_device_ui (live app newer)"
+    }
+  ],
+  "valid_json": true
+}
